@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { pipeline } from "node:stream/promises";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
+import { fileURLToPath } from "node:url";
 
 const execFileAsync = promisify(execFile);
 const ROOT = new URL("../", import.meta.url);
@@ -44,6 +45,27 @@ function assetName(id) {
   return `rug-${safeId || "item"}.jpg`;
 }
 
+function shortRecordId(blockId) {
+  return String(blockId || "")
+    .replace(/[^a-z0-9]/gi, "")
+    .slice(-12)
+    .toLowerCase();
+}
+
+function duplicateIds(rugs) {
+  const counts = new Map();
+  for (const rug of rugs) counts.set(rug.id, (counts.get(rug.id) || 0) + 1);
+  return new Set([...counts].filter(([, count]) => count > 1).map(([id]) => id));
+}
+
+function assetNameForRecord(rug, duplicates) {
+  if (!duplicates.has(rug.id)) return assetName(rug.id);
+
+  const base = assetName(rug.id).replace(/\.jpg$/, "");
+  const suffix = shortRecordId(rug.notionBlockId);
+  return `${base}-${suffix || "duplicate"}.jpg`;
+}
+
 async function pathExists(path) {
   try {
     await readFile(path);
@@ -78,6 +100,7 @@ async function extractImageStream(zipPath, imageName, destination) {
 
 const args = parseArgs(process.argv.slice(2));
 const data = readDataScript(await readFile(DATA_FILE, "utf8"));
+const duplicates = duplicateIds(data.rugs);
 const candidates = data.rugs.filter((rug) => {
   if (!rug.downloadUrl) return false;
   if (args.ids.size) return args.ids.has(rug.id);
@@ -90,15 +113,23 @@ await mkdir(ASSET_DIR, { recursive: true });
 console.log(`Preparing ${selected.length} thumbnail${selected.length === 1 ? "" : "s"}.`);
 console.log("Run with --all only if you expect a large Dropbox download.");
 
+const results = {
+  written: 0,
+  skipped: 0,
+  failed: [],
+};
+
 for (const rug of selected) {
-  const assetPath = new URL(`../assets/${assetName(rug.id)}`, import.meta.url);
+  const name = assetNameForRecord(rug, duplicates);
+  const assetPath = fileURLToPath(new URL(`../assets/${name}`, import.meta.url));
   if (!args.force && (await pathExists(assetPath))) {
     console.log(`Skip ${rug.id}: thumbnail already exists`);
+    results.skipped += 1;
     continue;
   }
 
   const tempDir = await mkdtemp(join(tmpdir(), "rug-zip-"));
-  const zipPath = join(tempDir, `${assetName(rug.id)}.zip`);
+  const zipPath = join(tempDir, `${name}.zip`);
 
   try {
     console.log(`Download ${rug.id}`);
@@ -108,11 +139,21 @@ for (const rug of selected) {
       console.log(`No image found for ${rug.id}`);
       continue;
     }
-    await extractImageStream(zipPath, imageName, assetPath.pathname);
-    console.log(`Wrote assets/${assetName(rug.id)}`);
+    await extractImageStream(zipPath, imageName, assetPath);
+    console.log(`Wrote assets/${name}`);
+    results.written += 1;
+  } catch (error) {
+    console.log(`Failed ${rug.id}: ${error.message}`);
+    results.failed.push({ id: rug.id, error: error.message });
   } finally {
     await rm(tempDir, { recursive: true, force: true });
   }
 }
 
+console.log(
+  `Finished. Wrote ${results.written}, skipped ${results.skipped}, failed ${results.failed.length}.`,
+);
+if (results.failed.length) {
+  console.log(JSON.stringify(results.failed, null, 2));
+}
 console.log("Re-run `node scripts/fetch-notion-data.mjs` so data/rugs.js points to any new thumbnails.");

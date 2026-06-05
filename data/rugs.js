@@ -3,7 +3,7 @@ window.RUG_DATA = {
     "pageId": "1e94b7cd-2f0a-80d2-971f-dd611146ca29",
     "collectionId": "1e94b7cd-2f0a-803e-b439-000b84628abf",
     "collectionViewId": "1e94b7cd-2f0a-806d-a51c-000cdf6684b1",
-    "fetchedAt": "2026-06-05T01:11:03.605Z",
+    "fetchedAt": "2026-06-05T02:28:40.424Z",
     "originalUrl": "https://rayvisuals.notion.site/rugdatabase?v=2c04b7cd2f0a800e8240000c6de2b0da"
   },
   "summary": {
@@ -47,7 +47,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/kb25bzk7bxutmq459da0l/AFnNThku-t2xg-vlMHHm8BQ?rlkey=xw5pw14czezapxgtvs6n5m6er&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/kb25bzk7bxutmq459da0l/AFnNThku-t2xg-vlMHHm8BQ?rlkey=xw5pw14czezapxgtvs6n5m6er&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-305.jpg"
     },
     {
       "id": "307",
@@ -61,7 +61,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/tlc1tm2qx4id5a17ndv0d/AGD9EnzseY7hsN_pr6Zm69o?rlkey=ymiiv4lb4gqan9us2mukozyd6&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/tlc1tm2qx4id5a17ndv0d/AGD9EnzseY7hsN_pr6Zm69o?rlkey=ymiiv4lb4gqan9us2mukozyd6&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-307.jpg"
     },
     {
       "id": "312",
@@ -75,7 +75,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/9b2pb5eksv73647f0ygs7/ALvjy37zWWvMHBswpiNwqN8?rlkey=n9nmvf51w3n0ceaeqy1rwf3tz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/9b2pb5eksv73647f0ygs7/ALvjy37zWWvMHBswpiNwqN8?rlkey=n9nmvf51w3n0ceaeqy1rwf3tz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-312.jpg"
     },
     {
       "id": "313",
@@ -89,7 +89,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/relbwc03rwq0a8was23hx/AFaUbe5J7ZNiQQVumC_QYZQ?rlkey=q2516i0uoaacqnhvnadf9ln80&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/relbwc03rwq0a8was23hx/AFaUbe5J7ZNiQQVumC_QYZQ?rlkey=q2516i0uoaacqnhvnadf9ln80&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-313.jpg"
     },
     {
       "id": "317",
@@ -103,7 +103,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/8t49gbff65pj3evdgvce6/AJ8GnDcOqCC5q6lIDGTiFOA?rlkey=iglxgoddmonsn1n65usjwsibv&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/8t49gbff65pj3evdgvce6/AJ8GnDcOqCC5q6lIDGTiFOA?rlkey=iglxgoddmonsn1n65usjwsibv&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-317.jpg"
     },
     {
       "id": "325",
@@ -117,7 +117,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/vozugp67svu7qnknt6vrt/AHZ66P0NYV97XuBQOz5v3xA?rlkey=ikhrnquvfadk26z8jjuriqntl&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/vozugp67svu7qnknt6vrt/AHZ66P0NYV97XuBQOz5v3xA?rlkey=ikhrnquvfadk26z8jjuriqntl&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-325.jpg"
     },
     {
       "id": "326",
@@ -131,7 +131,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/vk0gn5xao9yosi73wmiwf/AE1EeDXPaNFAPtY54Axd_dc?rlkey=58az340skd09v9lx51t7rhif8&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/vk0gn5xao9yosi73wmiwf/AE1EeDXPaNFAPtY54Axd_dc?rlkey=58az340skd09v9lx51t7rhif8&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-326.jpg"
     },
     {
       "id": "327",
@@ -145,7 +145,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/41wtbyti6r9nohvubk6yh/AJz736CdetawrYo-P8TjhNM?rlkey=shacwswmil6tuv3hosdfhjlty&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/41wtbyti6r9nohvubk6yh/AJz736CdetawrYo-P8TjhNM?rlkey=shacwswmil6tuv3hosdfhjlty&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-327.jpg"
     },
     {
       "id": "328",
@@ -159,7 +159,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ifqwrn91hjlkca6vmyqbs/ALguhERIjjMo4oJ75NV8dtk?rlkey=aabzjliqaupi6wyvcqyez9zd8&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ifqwrn91hjlkca6vmyqbs/ALguhERIjjMo4oJ75NV8dtk?rlkey=aabzjliqaupi6wyvcqyez9zd8&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-328.jpg"
     },
     {
       "id": "329",
@@ -173,7 +173,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/u48g9zzkp316djattfm5w/APyS3AYJC1HaXCQ18wrZXys?rlkey=7s6tscl9qy8v3326cc7wqw092&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/u48g9zzkp316djattfm5w/APyS3AYJC1HaXCQ18wrZXys?rlkey=7s6tscl9qy8v3326cc7wqw092&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-329.jpg"
     },
     {
       "id": "330",
@@ -187,7 +187,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fcud4fyl7e8mivhimcuik/AIRaIzoddEF0kTwCnKVMp4k?rlkey=gk6uznw77z05cx4nhv78zxbsg&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fcud4fyl7e8mivhimcuik/AIRaIzoddEF0kTwCnKVMp4k?rlkey=gk6uznw77z05cx4nhv78zxbsg&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-330.jpg"
     },
     {
       "id": "331",
@@ -201,7 +201,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/n16fypwfd0zhrks3g0qsf/AOeGKnIwzGnzhywEL5or5fk?rlkey=kb7jc37muzo87wqh02uoaz5cc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/n16fypwfd0zhrks3g0qsf/AOeGKnIwzGnzhywEL5or5fk?rlkey=kb7jc37muzo87wqh02uoaz5cc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-331.jpg"
     },
     {
       "id": "332",
@@ -215,7 +215,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/nlnxe4kzov83qanffb6qf/AAE7YRlW3iE54u1Rp2H5N_Y?rlkey=3z3nviiyo5igrjcdimnhre1zt&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/nlnxe4kzov83qanffb6qf/AAE7YRlW3iE54u1Rp2H5N_Y?rlkey=3z3nviiyo5igrjcdimnhre1zt&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-332.jpg"
     },
     {
       "id": "334",
@@ -229,7 +229,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ztve5tiumqpu8480olkz6/APC4iErcR2FHQpefKyoOLbE?rlkey=romrel1j32kzes4o6gh832664&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ztve5tiumqpu8480olkz6/APC4iErcR2FHQpefKyoOLbE?rlkey=romrel1j32kzes4o6gh832664&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-334.jpg"
     },
     {
       "id": "337",
@@ -243,7 +243,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/sgu1qcnerrmxdvzyuzzy4/AFYd2HHy99J8yp0aPEhtz08?rlkey=yn7p7tvawscvlbyiddmeebwtf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/sgu1qcnerrmxdvzyuzzy4/AFYd2HHy99J8yp0aPEhtz08?rlkey=yn7p7tvawscvlbyiddmeebwtf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-337.jpg"
     },
     {
       "id": "338",
@@ -257,7 +257,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/d8ce9iu8uaj4vn0h5i6lc/AM4ozInvQ78bm57GbiKXHfo?rlkey=jhgxs9hrf1v0zbqtmum137qp4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/d8ce9iu8uaj4vn0h5i6lc/AM4ozInvQ78bm57GbiKXHfo?rlkey=jhgxs9hrf1v0zbqtmum137qp4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-338.jpg"
     },
     {
       "id": "345",
@@ -271,7 +271,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6bve57apruz2figmxhawa/AHaHIlxVdXEYVEZ0Q9sZzCw?rlkey=7lr794m8d30ghfe3ba71qm2o7&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6bve57apruz2figmxhawa/AHaHIlxVdXEYVEZ0Q9sZzCw?rlkey=7lr794m8d30ghfe3ba71qm2o7&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-345.jpg"
     },
     {
       "id": "346",
@@ -285,7 +285,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/bdljhvkzu27h3x2u4reoq/AB5SNVguJjbBLugfDQpxxrA?rlkey=zkg4awsxkjwp1k7g5q3wzuhwa&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/bdljhvkzu27h3x2u4reoq/AB5SNVguJjbBLugfDQpxxrA?rlkey=zkg4awsxkjwp1k7g5q3wzuhwa&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-346.jpg"
     },
     {
       "id": "371",
@@ -299,7 +299,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/am9fmfz346p0ga6r55dkp/ANFAZP8kcVdCsMHqmR0rE6E?rlkey=hqx5isc2ga2n5u9x0qwrj1lga&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/am9fmfz346p0ga6r55dkp/ANFAZP8kcVdCsMHqmR0rE6E?rlkey=hqx5isc2ga2n5u9x0qwrj1lga&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-371.jpg"
     },
     {
       "id": "375",
@@ -313,7 +313,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/vldutocrm95j0mgl6mrpl/AI9FLIbjvruiVyA5IezYMnc?rlkey=h92akkdej9qv35pn6240srxiv&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/vldutocrm95j0mgl6mrpl/AI9FLIbjvruiVyA5IezYMnc?rlkey=h92akkdej9qv35pn6240srxiv&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-375.jpg"
     },
     {
       "id": "510",
@@ -327,7 +327,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/h7fvp8wy5etosg51xq66w/ACxZ7H4675Hm-2ftr9gfoqA?rlkey=u5gbkzidhxmu04ym0gh6ljgx4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/h7fvp8wy5etosg51xq66w/ACxZ7H4675Hm-2ftr9gfoqA?rlkey=u5gbkzidhxmu04ym0gh6ljgx4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-510.jpg"
     },
     {
       "id": "514",
@@ -341,7 +341,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/3ygtnn9pspp4s3bph1htn/AIO2zTHHNd7CHTRoJLAKDLQ?rlkey=nbvzyqqg9tnlhgbvbmc3nfqjh&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/3ygtnn9pspp4s3bph1htn/AIO2zTHHNd7CHTRoJLAKDLQ?rlkey=nbvzyqqg9tnlhgbvbmc3nfqjh&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-514.jpg"
     },
     {
       "id": "515",
@@ -355,7 +355,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/u6xo55phm2rjde0dh8d3n/AFNWuPHsmhtf4760iMHCSNI?rlkey=g9cl55etjq8wx2oxofh2cvufn&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/u6xo55phm2rjde0dh8d3n/AFNWuPHsmhtf4760iMHCSNI?rlkey=g9cl55etjq8wx2oxofh2cvufn&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-515.jpg"
     },
     {
       "id": "516",
@@ -369,7 +369,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7al2ctljw3sjuxtpukr8p/AIiPFal4ZI2PZPvk8Xr3Nmc?rlkey=tuibtn35s45p7oc4e550on2e7&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7al2ctljw3sjuxtpukr8p/AIiPFal4ZI2PZPvk8Xr3Nmc?rlkey=tuibtn35s45p7oc4e550on2e7&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-516.jpg"
     },
     {
       "id": "517",
@@ -383,7 +383,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/mj67d02mhlvis6yyiao9t/AMmttUpzswmGoeVBUwvSJmI?rlkey=k2b1jmy565qa5x28uywvg1reh&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/mj67d02mhlvis6yyiao9t/AMmttUpzswmGoeVBUwvSJmI?rlkey=k2b1jmy565qa5x28uywvg1reh&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-517.jpg"
     },
     {
       "id": "518",
@@ -397,7 +397,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6fupwfit46kwk7oxjs81a/AHPmE4M36XqO_LEsiJm9anY?rlkey=z9yzvtmm99p0ygnh22xzsn2px&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6fupwfit46kwk7oxjs81a/AHPmE4M36XqO_LEsiJm9anY?rlkey=z9yzvtmm99p0ygnh22xzsn2px&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-518.jpg"
     },
     {
       "id": "521",
@@ -411,7 +411,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/pnfob33hpqzzxsgdo5c50/ADU0K4ZW25l72T4qcIMVFd4?rlkey=su8fmbu4nxkxlml5iv8fgkqes&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/pnfob33hpqzzxsgdo5c50/ADU0K4ZW25l72T4qcIMVFd4?rlkey=su8fmbu4nxkxlml5iv8fgkqes&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-521.jpg"
     },
     {
       "id": "529",
@@ -425,7 +425,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/dnnyrem6swbpmffwpuwl2/AMQOIUYr6wTtFuz3BqgZ6yg?rlkey=hmk6x2voopss74dbkpezxdktu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/dnnyrem6swbpmffwpuwl2/AMQOIUYr6wTtFuz3BqgZ6yg?rlkey=hmk6x2voopss74dbkpezxdktu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-529.jpg"
     },
     {
       "id": "531",
@@ -439,7 +439,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/u0z45m39sotf54lhbb894/AG8Pni3rI8_ds-uwwpnq1U4?rlkey=zapva5w3m0rdme72k2bwzd0bk&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/u0z45m39sotf54lhbb894/AG8Pni3rI8_ds-uwwpnq1U4?rlkey=zapva5w3m0rdme72k2bwzd0bk&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-531.jpg"
     },
     {
       "id": "534",
@@ -453,7 +453,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/cv0dsn276nv599b0of6s8/ALF_t3bFwsssM_0m4JXmlyo?rlkey=7pacq5oq5t5dj0p6lyk9q18bg&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/cv0dsn276nv599b0of6s8/ALF_t3bFwsssM_0m4JXmlyo?rlkey=7pacq5oq5t5dj0p6lyk9q18bg&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-534.jpg"
     },
     {
       "id": "535",
@@ -467,7 +467,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/pjtd1h9px9xm01w98sy3a/AFNjT9Rdf8e9-_D-w1uVw5M?rlkey=ictb8qgru7c8lac4xrvvtb5gz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/pjtd1h9px9xm01w98sy3a/AFNjT9Rdf8e9-_D-w1uVw5M?rlkey=ictb8qgru7c8lac4xrvvtb5gz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-535.jpg"
     },
     {
       "id": "541",
@@ -481,7 +481,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/laszf20a2fme22zv0i89q/ALvoaTDpEvi7e9EqtdOo8rw?rlkey=x1axfy747ko8b8lgbptp2n84v&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/laszf20a2fme22zv0i89q/ALvoaTDpEvi7e9EqtdOo8rw?rlkey=x1axfy747ko8b8lgbptp2n84v&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-541.jpg"
     },
     {
       "id": "546",
@@ -495,7 +495,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/yiod1jlxvh470f46t29vp/APIBIlsfRjOpVKRGFKG4KoE?rlkey=evlb841dww9rvkg50zbnmysow&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/yiod1jlxvh470f46t29vp/APIBIlsfRjOpVKRGFKG4KoE?rlkey=evlb841dww9rvkg50zbnmysow&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-546.jpg"
     },
     {
       "id": "552",
@@ -509,7 +509,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/z17vai69ag2smddhvlvmc/ADABxvi9oW80ksWxzGhVjQY?rlkey=6togp26zz41mcad6cd884hjoo&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/z17vai69ag2smddhvlvmc/ADABxvi9oW80ksWxzGhVjQY?rlkey=6togp26zz41mcad6cd884hjoo&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-552.jpg"
     },
     {
       "id": "554",
@@ -523,7 +523,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ur997bdlfakpujueou2gr/ALvjx6KwZwypGfNrUP_Wiww?rlkey=jnevzivwa4w72g1yrw618qiim&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ur997bdlfakpujueou2gr/ALvjx6KwZwypGfNrUP_Wiww?rlkey=jnevzivwa4w72g1yrw618qiim&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-554.jpg"
     },
     {
       "id": "557",
@@ -537,7 +537,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6qsa8e54oev533s44ystc/AOPCh6NwF_UREZrFAOCBhEE?rlkey=y25xky5cr66d2yryy97r7vrhx&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6qsa8e54oev533s44ystc/AOPCh6NwF_UREZrFAOCBhEE?rlkey=y25xky5cr66d2yryy97r7vrhx&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-557.jpg"
     },
     {
       "id": "561",
@@ -551,7 +551,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7hfvxxscwhmqq9u4q638n/ALhRcG0UgySmHrpo0-BZfdE?rlkey=gx9we16szv7rv7qro9sgqryjc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7hfvxxscwhmqq9u4q638n/ALhRcG0UgySmHrpo0-BZfdE?rlkey=gx9we16szv7rv7qro9sgqryjc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-561.jpg"
     },
     {
       "id": "562",
@@ -565,7 +565,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/dwkhptuergi9r1h3ss0ts/AJEokqChH2z_5tdFxiRqoCc?rlkey=xym317zhbcp0ftd138vuzxdj2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/dwkhptuergi9r1h3ss0ts/AJEokqChH2z_5tdFxiRqoCc?rlkey=xym317zhbcp0ftd138vuzxdj2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-562.jpg"
     },
     {
       "id": "563",
@@ -579,7 +579,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/9cgmxvtqvjvq27ngljrmi/AC90LT0uHCIGzvWAwpMims0?rlkey=vqhprhjxl8u7yaeqkneir5n81&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/9cgmxvtqvjvq27ngljrmi/AC90LT0uHCIGzvWAwpMims0?rlkey=vqhprhjxl8u7yaeqkneir5n81&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-563.jpg"
     },
     {
       "id": "574",
@@ -593,7 +593,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/mu3ye72rn7py0hqdgcqvz/AIJY578pKO9omazmslol1no?rlkey=ovisttk0mpmte44i6sg3jk4tr&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/mu3ye72rn7py0hqdgcqvz/AIJY578pKO9omazmslol1no?rlkey=ovisttk0mpmte44i6sg3jk4tr&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-574.jpg"
     },
     {
       "id": "650",
@@ -607,7 +607,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6aw0vmlsgmblyd50mnj39/AKNCcepLTh2wf_cbkdj5_cg?rlkey=otypeasnnl4d107gedkg8dccu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6aw0vmlsgmblyd50mnj39/AKNCcepLTh2wf_cbkdj5_cg?rlkey=otypeasnnl4d107gedkg8dccu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-650.jpg"
     },
     {
       "id": "700",
@@ -621,7 +621,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/dwcjs00497siplz0drxc1/AGKT9TpWMUmL1Vjds41UPRk?rlkey=gqphhew18wht5ha25lkohzyr3&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/dwcjs00497siplz0drxc1/AGKT9TpWMUmL1Vjds41UPRk?rlkey=gqphhew18wht5ha25lkohzyr3&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-700-d97da7180114.jpg"
     },
     {
       "id": "2027",
@@ -635,7 +635,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fcswsk5v7c0hd7a0wfcrd/ACGqrO7ZGrVKspSLSJA6q1Y?rlkey=6imcazyaf2q7w39ox89kwdcmd&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fcswsk5v7c0hd7a0wfcrd/ACGqrO7ZGrVKspSLSJA6q1Y?rlkey=6imcazyaf2q7w39ox89kwdcmd&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-2027.jpg"
     },
     {
       "id": "D-M-10",
@@ -649,7 +649,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/dyk16uxq7b7askq5w3hsq/ACQOK5tiAVDP9r3m_eq33Lg?rlkey=xlsw536f7nb6zuujmixkf9piu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/dyk16uxq7b7askq5w3hsq/ACQOK5tiAVDP9r3m_eq33Lg?rlkey=xlsw536f7nb6zuujmixkf9piu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-d-m-10.jpg"
     },
     {
       "id": "K014",
@@ -663,7 +663,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ej4m5v7gjcb79m5gjxhr3/AGffwskniU9MYuZw8dVsZ4k?rlkey=jzcwkyw0zuc96sc9jw1qwom9k&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ej4m5v7gjcb79m5gjxhr3/AGffwskniU9MYuZw8dVsZ4k?rlkey=jzcwkyw0zuc96sc9jw1qwom9k&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-k014.jpg"
     },
     {
       "id": "RA13-30",
@@ -677,7 +677,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/yiaagb8dm6kkgxgfwwai2/AAhG_BOls3dmh7sXD_ddDbk?rlkey=67u5glji5vdlhwnulu9bptmo7&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/yiaagb8dm6kkgxgfwwai2/AAhG_BOls3dmh7sXD_ddDbk?rlkey=67u5glji5vdlhwnulu9bptmo7&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-30.jpg"
     },
     {
       "id": "RA13-31",
@@ -691,7 +691,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/exp5pfs29l94889l35hcp/AE9GbARynLrFj6LuEkkiUYM?rlkey=37nmsfwo37r4eo1bpovty8lps&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/exp5pfs29l94889l35hcp/AE9GbARynLrFj6LuEkkiUYM?rlkey=37nmsfwo37r4eo1bpovty8lps&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-31.jpg"
     },
     {
       "id": "RA13-36",
@@ -705,7 +705,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7zkwcnnr5cj2xgj0xwc6v/AMsxsKthyVLdMULMAU_VpJA?rlkey=7enxfvl3fp9s3qeeksouazpjo&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7zkwcnnr5cj2xgj0xwc6v/AMsxsKthyVLdMULMAU_VpJA?rlkey=7enxfvl3fp9s3qeeksouazpjo&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-36.jpg"
     },
     {
       "id": "U76",
@@ -719,7 +719,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/xpmi4z0qcf1yc33gn4jam/ADrya0oAt73a6aTcaylVqug?rlkey=4ad8hne5d212oe9e9gs76ejr5&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/xpmi4z0qcf1yc33gn4jam/ADrya0oAt73a6aTcaylVqug?rlkey=4ad8hne5d212oe9e9gs76ejr5&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u76.jpg"
     },
     {
       "id": "U300",
@@ -733,7 +733,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fr1yimn8vj5pukxcyb47x/AGgE2EPITwAkipwtBx6Hfl4?rlkey=1ofv3mm3moyiszkrtg8a96ffs&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fr1yimn8vj5pukxcyb47x/AGgE2EPITwAkipwtBx6Hfl4?rlkey=1ofv3mm3moyiszkrtg8a96ffs&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u300.jpg"
     },
     {
       "id": "U301",
@@ -747,7 +747,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/dm7h8erh0np8ot1rc7qs3/AL4JjkwINXIfVff0zOeK_9A?rlkey=sqg6c7cn8h8pamxfvuxpxcu7a&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/dm7h8erh0np8ot1rc7qs3/AL4JjkwINXIfVff0zOeK_9A?rlkey=sqg6c7cn8h8pamxfvuxpxcu7a&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u301.jpg"
     },
     {
       "id": "U302",
@@ -761,7 +761,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/3q7vnlj8thdqya8s45v63/AEsf78XafRIg7lgFm1D2DnE?rlkey=22hwxndaqxuhlh5cyqezi7ssy&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/3q7vnlj8thdqya8s45v63/AEsf78XafRIg7lgFm1D2DnE?rlkey=22hwxndaqxuhlh5cyqezi7ssy&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u302.jpg"
     },
     {
       "id": "U303",
@@ -775,7 +775,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/v10m70965ebsa3y2ooepj/AP3m452JmaCujJwh8EGWEnA?rlkey=jpl4ln7iwrnzgdncq9m6qvvr8&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/v10m70965ebsa3y2ooepj/AP3m452JmaCujJwh8EGWEnA?rlkey=jpl4ln7iwrnzgdncq9m6qvvr8&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u303.jpg"
     },
     {
       "id": "W043",
@@ -789,7 +789,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/3x5cufvwsns8j6ozr0ecb/APlWxuzL_c7t6E2-fZqPQRE?rlkey=v5wd6hcvg84dfujby3fbx1k5k&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/3x5cufvwsns8j6ozr0ecb/APlWxuzL_c7t6E2-fZqPQRE?rlkey=v5wd6hcvg84dfujby3fbx1k5k&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-w043.jpg"
     },
     {
       "id": "44-0511",
@@ -803,7 +803,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/u2kyrlvhcp37r4xs2uqs6/AK-ghy0bcZBRMXgUyzR0Hcc?rlkey=1aq2f1m7lbtwy30xq223bh98o&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/u2kyrlvhcp37r4xs2uqs6/AK-ghy0bcZBRMXgUyzR0Hcc?rlkey=1aq2f1m7lbtwy30xq223bh98o&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-44-0511.jpg"
     },
     {
       "id": "210",
@@ -817,7 +817,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/60lcqny38s6h7wywv0e3z/AIYqn1LNmWYDrblNmWM2MHQ?rlkey=molvloe8nhx22kon3cxd7ha5h&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/60lcqny38s6h7wywv0e3z/AIYqn1LNmWYDrblNmWM2MHQ?rlkey=molvloe8nhx22kon3cxd7ha5h&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-210.jpg"
     },
     {
       "id": "211",
@@ -831,7 +831,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/gkj8mtvk78bc5nw3keext/AJ1DQkOyP8qCIAJE96KweR8?rlkey=9fjcdzm03tmp7iyzebwqbeajv&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/gkj8mtvk78bc5nw3keext/AJ1DQkOyP8qCIAJE96KweR8?rlkey=9fjcdzm03tmp7iyzebwqbeajv&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-211-e791cb9ed450.jpg"
     },
     {
       "id": "266",
@@ -845,7 +845,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/th3ex5k3pfn3bfy893zyk/ACPAhc0V1lPPAdGKHeIRhBI?rlkey=x0wn0zsm5rf9jxtyw9rwlqhv9&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/th3ex5k3pfn3bfy893zyk/ACPAhc0V1lPPAdGKHeIRhBI?rlkey=x0wn0zsm5rf9jxtyw9rwlqhv9&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-266.jpg"
     },
     {
       "id": "278",
@@ -859,7 +859,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/vyjispcf2zbguwft5rq92/AEPlHyO5W18BMNQGtYBYh9U?rlkey=d0k0ynovo40fzx8qu5ewswsur&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/vyjispcf2zbguwft5rq92/AEPlHyO5W18BMNQGtYBYh9U?rlkey=d0k0ynovo40fzx8qu5ewswsur&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-278.jpg"
     },
     {
       "id": "309",
@@ -873,7 +873,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ho67hk9e3rht3batm3nge/ANnDgh7bcbssncZRie0w4iA?rlkey=gijf4ynxvjaqat50ho9pg8weh&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ho67hk9e3rht3batm3nge/ANnDgh7bcbssncZRie0w4iA?rlkey=gijf4ynxvjaqat50ho9pg8weh&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-309.jpg"
     },
     {
       "id": "309-2",
@@ -887,7 +887,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/bk7hsjtt4gqxoq0pq74u1/ACwYf17Agtcl6WFSirnjqT0?rlkey=38m6n31zbxfb7yej7nrn3gwxv&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/bk7hsjtt4gqxoq0pq74u1/ACwYf17Agtcl6WFSirnjqT0?rlkey=38m6n31zbxfb7yej7nrn3gwxv&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-309-2.jpg"
     },
     {
       "id": "319",
@@ -901,7 +901,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/auqxbkebi8u8tlsit7f9a/ADpzad2f0kty9E6kZ_2pnn0?rlkey=6yjzsl3r3th12r5kgt9eda5zx&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/auqxbkebi8u8tlsit7f9a/ADpzad2f0kty9E6kZ_2pnn0?rlkey=6yjzsl3r3th12r5kgt9eda5zx&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-319.jpg"
     },
     {
       "id": "533",
@@ -915,7 +915,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/sqqdrvze41wnt4mdl4h07/AJWp4PMr-nEi0n526PDlqtM?rlkey=gacb0jv3bpsf91em7vuzgczb8&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/sqqdrvze41wnt4mdl4h07/AJWp4PMr-nEi0n526PDlqtM?rlkey=gacb0jv3bpsf91em7vuzgczb8&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-533.jpg"
     },
     {
       "id": "579",
@@ -929,7 +929,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/hp80745wbgd45hd7dsf20/AEoUR3s1OlLj13VuDx7ygc0?rlkey=qq4ink5qtg5m6lpe5bf5irhf1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/hp80745wbgd45hd7dsf20/AEoUR3s1OlLj13VuDx7ygc0?rlkey=qq4ink5qtg5m6lpe5bf5irhf1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-579.jpg"
     },
     {
       "id": "583",
@@ -943,7 +943,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ta4og3gjmbgvcfbyyafg0/AAbkshAqC4oYLfZUeWOdMm8?rlkey=ht2v31a2vueplpbt7c7ldlmft&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ta4og3gjmbgvcfbyyafg0/AAbkshAqC4oYLfZUeWOdMm8?rlkey=ht2v31a2vueplpbt7c7ldlmft&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-583.jpg"
     },
     {
       "id": "587",
@@ -957,7 +957,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/8fwahccixsxcdm9zuml5j/AJj_Qi7oG5RI04irzjoxkZM?rlkey=i5k065vcar5i4t9t16pws51ks&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/8fwahccixsxcdm9zuml5j/AJj_Qi7oG5RI04irzjoxkZM?rlkey=i5k065vcar5i4t9t16pws51ks&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-587.jpg"
     },
     {
       "id": "589",
@@ -971,7 +971,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/zje5th5fc9igbi7iqy2fx/AFJ9NhMaMZgIHezyFOBbKg4?rlkey=1nvru4pd7fl4llhg60jjgr42j&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/zje5th5fc9igbi7iqy2fx/AFJ9NhMaMZgIHezyFOBbKg4?rlkey=1nvru4pd7fl4llhg60jjgr42j&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-589.jpg"
     },
     {
       "id": "590",
@@ -985,7 +985,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/zcdtts16izqfuop9u0e0y/AIwjIbtWMzgcikhgOzlbrdo?rlkey=9gtfba5zoezomzyu9xthkvqof&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/zcdtts16izqfuop9u0e0y/AIwjIbtWMzgcikhgOzlbrdo?rlkey=9gtfba5zoezomzyu9xthkvqof&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-590.jpg"
     },
     {
       "id": "602",
@@ -999,7 +999,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/k9rvlnchr4sw3ix22fhph/AOSSxUbyIPku4HncBfgMRlE?rlkey=u2s1420q49o9v4y35fdwz2hva&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/k9rvlnchr4sw3ix22fhph/AOSSxUbyIPku4HncBfgMRlE?rlkey=u2s1420q49o9v4y35fdwz2hva&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-602.jpg"
     },
     {
       "id": "603",
@@ -1013,7 +1013,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/9uq3t72eaze405xoegkts/ABS21aMEPtgaDobM9_Blwyo?rlkey=6b101vcc9i4vlib6tg9vd96g8&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/9uq3t72eaze405xoegkts/ABS21aMEPtgaDobM9_Blwyo?rlkey=6b101vcc9i4vlib6tg9vd96g8&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-603-de9e1d18611e.jpg"
     },
     {
       "id": "604",
@@ -1027,7 +1027,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/h085d5g5cfa8cejiam66o/AJm36TtJl3djGR-BTTIcDG0?rlkey=a8rjpzlh9u2oiewrll5i500ax&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/h085d5g5cfa8cejiam66o/AJm36TtJl3djGR-BTTIcDG0?rlkey=a8rjpzlh9u2oiewrll5i500ax&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-604-e36003f387f7.jpg"
     },
     {
       "id": "606",
@@ -1041,7 +1041,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/36gon7oxcucjj5uqcmkzc/ALfwCK8g64F5I-t1jSmicq8?rlkey=puzd1l3685vzqcmj40wbt6ekr&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/36gon7oxcucjj5uqcmkzc/ALfwCK8g64F5I-t1jSmicq8?rlkey=puzd1l3685vzqcmj40wbt6ekr&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-606.jpg"
     },
     {
       "id": "609",
@@ -1055,7 +1055,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/jl5q591k120e8avlhnask/ABFIIjKRyo70t5NADk4PNrM?rlkey=3egj20kp82rngala9m19iqjnv&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/jl5q591k120e8avlhnask/ABFIIjKRyo70t5NADk4PNrM?rlkey=3egj20kp82rngala9m19iqjnv&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-609.jpg"
     },
     {
       "id": "611",
@@ -1069,7 +1069,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/j3ey8o9geq70ekbdbmlkg/ADCR0C3lMylQ6alMn2nePYI?rlkey=fs9vck8rdww4cgq9b4bpvjjr1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/j3ey8o9geq70ekbdbmlkg/ADCR0C3lMylQ6alMn2nePYI?rlkey=fs9vck8rdww4cgq9b4bpvjjr1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-611.jpg"
     },
     {
       "id": "619",
@@ -1083,7 +1083,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/g6c0e80gmcay7ls1a8b9j/APJoKcpRpOt0S1mmfPoVLOc?rlkey=4xsso273sxj9r16qdp31d45la&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/g6c0e80gmcay7ls1a8b9j/APJoKcpRpOt0S1mmfPoVLOc?rlkey=4xsso273sxj9r16qdp31d45la&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-619.jpg"
     },
     {
       "id": "620",
@@ -1097,7 +1097,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/h762o8t70xr0rtwk8fmnw/AKKL3Xb28SfvVN-zbqMfpHw?rlkey=vdlcuu2t4vuutq17r113csuf1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/h762o8t70xr0rtwk8fmnw/AKKL3Xb28SfvVN-zbqMfpHw?rlkey=vdlcuu2t4vuutq17r113csuf1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-620.jpg"
     },
     {
       "id": "621",
@@ -1111,7 +1111,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ypm9u6d1azi2ejqm5xj52/AC6C-vG0-bTBIZjhAF6oT8k?rlkey=lhpwhivmzpymenksbc68fm7wt&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ypm9u6d1azi2ejqm5xj52/AC6C-vG0-bTBIZjhAF6oT8k?rlkey=lhpwhivmzpymenksbc68fm7wt&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-621.jpg"
     },
     {
       "id": "622",
@@ -1125,7 +1125,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ezl6lub6xwqb00pa9sucm/ACvN43PGqdEg_CjmZPje6k8?rlkey=m97nn2otd7bh3ytod4x9e9hc2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ezl6lub6xwqb00pa9sucm/ACvN43PGqdEg_CjmZPje6k8?rlkey=m97nn2otd7bh3ytod4x9e9hc2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-622.jpg"
     },
     {
       "id": "631",
@@ -1139,7 +1139,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/xy6h5vaauvgumaroxhvst/ALkfHocVggw8wN3g6E8lMHc?rlkey=e3h63ng03v4yevov6ayydnr5v&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/xy6h5vaauvgumaroxhvst/ALkfHocVggw8wN3g6E8lMHc?rlkey=e3h63ng03v4yevov6ayydnr5v&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-631.jpg"
     },
     {
       "id": "634",
@@ -1153,7 +1153,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/qv3xkohb4u4n6n9l28t7k/ANnjOWgxjLjmyXl08wM6cpc?rlkey=qdbw1excb509btqx90ckhtrjf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/qv3xkohb4u4n6n9l28t7k/ANnjOWgxjLjmyXl08wM6cpc?rlkey=qdbw1excb509btqx90ckhtrjf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-634.jpg"
     },
     {
       "id": "635",
@@ -1167,7 +1167,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/53fk3g01gpwxfgcx42fcy/APwKB9qQfkhPRFcrhWhFDvo?rlkey=3rlb7sbrn26j6al545qa81rpd&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/53fk3g01gpwxfgcx42fcy/APwKB9qQfkhPRFcrhWhFDvo?rlkey=3rlb7sbrn26j6al545qa81rpd&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-635.jpg"
     },
     {
       "id": "636",
@@ -1181,7 +1181,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/coyrv4am0o731jkhwadxy/AHZhuUFU2MbGYH0hEqvxavE?rlkey=3k1hl11xeu4v9alrjnfv7tcmz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/coyrv4am0o731jkhwadxy/AHZhuUFU2MbGYH0hEqvxavE?rlkey=3k1hl11xeu4v9alrjnfv7tcmz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-636.jpg"
     },
     {
       "id": "638",
@@ -1195,7 +1195,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4ibpsmhe5l79117cmaf0u/AOqyIwS_yxWtF6kAQfY58bE?rlkey=f7m4k7mkb45k093yqnjvt65dc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4ibpsmhe5l79117cmaf0u/AOqyIwS_yxWtF6kAQfY58bE?rlkey=f7m4k7mkb45k093yqnjvt65dc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-638.jpg"
     },
     {
       "id": "641",
@@ -1209,7 +1209,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/srdilis0ey6napuftp560/AM6RSXh-lBwBkC1etVdy56M?rlkey=hwoku2kpxranye4juny539eij&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/srdilis0ey6napuftp560/AM6RSXh-lBwBkC1etVdy56M?rlkey=hwoku2kpxranye4juny539eij&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-641.jpg"
     },
     {
       "id": "642",
@@ -1223,7 +1223,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fiwryzhg7ibr2jqcdy0z9/AMShKofxBni2Oq2g34btE3Y?rlkey=0f0htf3xvr1wcqi22wsbg2crg&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fiwryzhg7ibr2jqcdy0z9/AMShKofxBni2Oq2g34btE3Y?rlkey=0f0htf3xvr1wcqi22wsbg2crg&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-642.jpg"
     },
     {
       "id": "645",
@@ -1237,7 +1237,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ay5zby5q11qlbo59p6co2/AMLsGL_jJL3gAOL0EPtO6lQ?rlkey=gl2hwugr8fumaqfeyv1r34fn2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ay5zby5q11qlbo59p6co2/AMLsGL_jJL3gAOL0EPtO6lQ?rlkey=gl2hwugr8fumaqfeyv1r34fn2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-645.jpg"
     },
     {
       "id": "648",
@@ -1251,7 +1251,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ncq6zpm871xj58k5tzd2q/API_Pl-UVlrJFbJWxxildaU?rlkey=vwt7q7tko2s3thvw3sut5nnzg&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ncq6zpm871xj58k5tzd2q/API_Pl-UVlrJFbJWxxildaU?rlkey=vwt7q7tko2s3thvw3sut5nnzg&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-648.jpg"
     },
     {
       "id": "652",
@@ -1265,7 +1265,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6pcung7pzg9zc4f7q16rf/AEJyvaN3jDz4u7D5-So6vf4?rlkey=4bstntjm5csv3jhwuicmf8pz1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6pcung7pzg9zc4f7q16rf/AEJyvaN3jDz4u7D5-So6vf4?rlkey=4bstntjm5csv3jhwuicmf8pz1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-652.jpg"
     },
     {
       "id": "653",
@@ -1279,7 +1279,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/n34gkrjb00ukt4u6pblt8/ANPaOIUYsnDA5kqUOPK8Af4?rlkey=tiop6dahml4d8mhk9evls1frh&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/n34gkrjb00ukt4u6pblt8/ANPaOIUYsnDA5kqUOPK8Af4?rlkey=tiop6dahml4d8mhk9evls1frh&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-653-db2058cf569e.jpg"
     },
     {
       "id": "655",
@@ -1293,7 +1293,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/0eregy72xw83vpuqhhg49/AIsL8ZURTAPfwb9CnD_JCVI?rlkey=acknkz6663e6phvr2ey41l75i&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/0eregy72xw83vpuqhhg49/AIsL8ZURTAPfwb9CnD_JCVI?rlkey=acknkz6663e6phvr2ey41l75i&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-655.jpg"
     },
     {
       "id": "663",
@@ -1307,7 +1307,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/a0mahfq3ggj039ctn4yp9/AC7r4dILv_PNpWNevEP5__A?rlkey=vwgghxkzx4r6vanf817gcny15&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/a0mahfq3ggj039ctn4yp9/AC7r4dILv_PNpWNevEP5__A?rlkey=vwgghxkzx4r6vanf817gcny15&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-663.jpg"
     },
     {
       "id": "664",
@@ -1321,7 +1321,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/2n706qmj2oxzwnhjafzjy/AJDbWe5fYpyvuLNf3WM5x00?rlkey=b6wllvw4w250ghmhfdicne7v1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/2n706qmj2oxzwnhjafzjy/AJDbWe5fYpyvuLNf3WM5x00?rlkey=b6wllvw4w250ghmhfdicne7v1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-664.jpg"
     },
     {
       "id": "665",
@@ -1335,7 +1335,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/nqdlmf8qzdmcltbw0i6rb/AOayQ8hYegzYdhJPaepetx8?rlkey=a38pzhdhu63895eajhrifexy6&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/nqdlmf8qzdmcltbw0i6rb/AOayQ8hYegzYdhJPaepetx8?rlkey=a38pzhdhu63895eajhrifexy6&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-665.jpg"
     },
     {
       "id": "667",
@@ -1349,7 +1349,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/cu7ad84gjof6a8pg113yb/AAfU-wo61wc56rgay2H0OTI?rlkey=v5mry6qvl9mpv2sle9z4uji80&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/cu7ad84gjof6a8pg113yb/AAfU-wo61wc56rgay2H0OTI?rlkey=v5mry6qvl9mpv2sle9z4uji80&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-667.jpg"
     },
     {
       "id": "668",
@@ -1363,7 +1363,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/68slkuo2et8xq9dk1erxw/ADY_sKSXeMndZZ0bF3L7DUU?rlkey=1v0lgw7ud4df616cytg3wp1ap&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/68slkuo2et8xq9dk1erxw/ADY_sKSXeMndZZ0bF3L7DUU?rlkey=1v0lgw7ud4df616cytg3wp1ap&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-668.jpg"
     },
     {
       "id": "669",
@@ -1377,7 +1377,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ullf4fwggcs1w90785w7x/AG8WBsJBPffCFhXEunGWgiE?rlkey=s9j9lsu03s3lb5yeiuj9wziko&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ullf4fwggcs1w90785w7x/AG8WBsJBPffCFhXEunGWgiE?rlkey=s9j9lsu03s3lb5yeiuj9wziko&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-669-e01ee96aad04.jpg"
     },
     {
       "id": "671",
@@ -1391,7 +1391,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/jmrsc08og16efptbji3yq/AKQGa4Ao_cm9YirWdOHmKaM?rlkey=f14t5twltw7dy9nfnhmpwwt7k&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/jmrsc08og16efptbji3yq/AKQGa4Ao_cm9YirWdOHmKaM?rlkey=f14t5twltw7dy9nfnhmpwwt7k&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-671.jpg"
     },
     {
       "id": "709",
@@ -1405,7 +1405,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/hs4xsz37gaxkuqjkw3gzp/AGVr6mQdnhcX0dALC9QL63U?rlkey=nhz3rlxqqahjbkdec80ztpq58&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/hs4xsz37gaxkuqjkw3gzp/AGVr6mQdnhcX0dALC9QL63U?rlkey=nhz3rlxqqahjbkdec80ztpq58&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-709.jpg"
     },
     {
       "id": "920-00110",
@@ -1419,7 +1419,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fvwb2z1r6c8fq0775nw53/AMC1CVsTN36hqViM6nsHhQ0?rlkey=z37gxm10y7udzd7pofodjkuqk&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fvwb2z1r6c8fq0775nw53/AMC1CVsTN36hqViM6nsHhQ0?rlkey=z37gxm10y7udzd7pofodjkuqk&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-920-00110.jpg"
     },
     {
       "id": "F600",
@@ -1433,7 +1433,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/xs6sideiz86tlq5be8zly/AJsxyVyZorNeYpXbal3xIzg?rlkey=jrsezafcup18uysovfuhgh79p&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/xs6sideiz86tlq5be8zly/AJsxyVyZorNeYpXbal3xIzg?rlkey=jrsezafcup18uysovfuhgh79p&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-f600.jpg"
     },
     {
       "id": "N620",
@@ -1447,7 +1447,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/o7s65dabdoim8oyn6dn6l/ANgfwTcPlJBlE2bDwGddIAo?rlkey=gpeuzncqc3kpf6w632bu8cu5g&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/o7s65dabdoim8oyn6dn6l/ANgfwTcPlJBlE2bDwGddIAo?rlkey=gpeuzncqc3kpf6w632bu8cu5g&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-n620.jpg"
     },
     {
       "id": "RA13-40",
@@ -1461,7 +1461,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4o6s7baulyxtcv1k8ndka/AGC23DnCKT-I_SC2vNYTQ_c?rlkey=pniehiabmp8n9qhtpdfl1o919&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4o6s7baulyxtcv1k8ndka/AGC23DnCKT-I_SC2vNYTQ_c?rlkey=pniehiabmp8n9qhtpdfl1o919&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-40.jpg"
     },
     {
       "id": "RA13-65",
@@ -1475,7 +1475,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/r3f19vexcrvdw4vbxe4pc/ABWllIt8_OtKGpCRuq_ebXA?rlkey=7g28mth3h6ytj319e3xo5h6pc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/r3f19vexcrvdw4vbxe4pc/ABWllIt8_OtKGpCRuq_ebXA?rlkey=7g28mth3h6ytj319e3xo5h6pc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-65.jpg"
     },
     {
       "id": "RA13-66",
@@ -1489,7 +1489,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6a3kg0hlc424om05gvirc/AHyS23Hkn87qZRUs5q7dWaU?rlkey=ug1k6894t83xoatanqx5thsiu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6a3kg0hlc424om05gvirc/AHyS23Hkn87qZRUs5q7dWaU?rlkey=ug1k6894t83xoatanqx5thsiu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-66.jpg"
     },
     {
       "id": "RA13-96",
@@ -1503,7 +1503,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/g35kqb9oz0ljm8i8hcv71/ADKZcSVNzOI7sendSi4zHFg?rlkey=baw2z5swcb6l9zcrdd50oi1ya&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/g35kqb9oz0ljm8i8hcv71/ADKZcSVNzOI7sendSi4zHFg?rlkey=baw2z5swcb6l9zcrdd50oi1ya&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-96.jpg"
     },
     {
       "id": "121",
@@ -1517,7 +1517,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/5vnzt0idc1qmgs9q43vur/AHfPiKiI0cs9QQR8WLmJNsc?rlkey=gehmbnircbno3xptefao15jzt&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/5vnzt0idc1qmgs9q43vur/AHfPiKiI0cs9QQR8WLmJNsc?rlkey=gehmbnircbno3xptefao15jzt&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-121.jpg"
     },
     {
       "id": "123",
@@ -1531,7 +1531,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7cr58ei9bc16gw9hmbp4i/APAfeDTzo9UvF8_dKVye1f0?rlkey=utwsska09423ixdhwypihxhj4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7cr58ei9bc16gw9hmbp4i/APAfeDTzo9UvF8_dKVye1f0?rlkey=utwsska09423ixdhwypihxhj4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-123.jpg"
     },
     {
       "id": "124",
@@ -1545,7 +1545,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fgmcpgvcemvhtcxbrito7/AGM_CcTpTLjP8CidimbzBj0?rlkey=07lndnui42o5smpvxv7octk17&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fgmcpgvcemvhtcxbrito7/AGM_CcTpTLjP8CidimbzBj0?rlkey=07lndnui42o5smpvxv7octk17&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-124.jpg"
     },
     {
       "id": "128",
@@ -1559,7 +1559,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/1gu6q55meqjnjg8y97fpj/AB-nEG_9e6NHn7YJqvkaM5M?rlkey=jx7uxgyd9j8npxzqiqnq20jqz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/1gu6q55meqjnjg8y97fpj/AB-nEG_9e6NHn7YJqvkaM5M?rlkey=jx7uxgyd9j8npxzqiqnq20jqz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-128.jpg"
     },
     {
       "id": "131",
@@ -1573,7 +1573,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/5lv4ljkv4qa9t55cx9hfd/APrntC880cH9H8e6onjXN-s?rlkey=044yo1s0mpc2i1ca5jk04xtwp&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/5lv4ljkv4qa9t55cx9hfd/APrntC880cH9H8e6onjXN-s?rlkey=044yo1s0mpc2i1ca5jk04xtwp&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-131.jpg"
     },
     {
       "id": "137",
@@ -1587,7 +1587,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/73w52lbr0u2hk8sp9q5hi/ADRmHTqrpMM3l_8Lk9Q_9-Y?rlkey=g4difn60qqnr7vovtc8qn6och&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/73w52lbr0u2hk8sp9q5hi/ADRmHTqrpMM3l_8Lk9Q_9-Y?rlkey=g4difn60qqnr7vovtc8qn6och&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-137.jpg"
     },
     {
       "id": "138",
@@ -1601,7 +1601,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/2e7cf15nncfp8zega4z0y/ABTEXwXPyrinZX_6AtszExI?rlkey=c40au9hguzogwh2g1az5z4bqy&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/2e7cf15nncfp8zega4z0y/ABTEXwXPyrinZX_6AtszExI?rlkey=c40au9hguzogwh2g1az5z4bqy&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-138.jpg"
     },
     {
       "id": "139",
@@ -1615,7 +1615,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/vqtzgiy7sc8ty9n0dat16/AFIeYFJp8GHwPlGyAi52RM4?rlkey=8e2qvqhirnnloeltuu3vj8h40&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/vqtzgiy7sc8ty9n0dat16/AFIeYFJp8GHwPlGyAi52RM4?rlkey=8e2qvqhirnnloeltuu3vj8h40&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-139.jpg"
     },
     {
       "id": "141",
@@ -1629,7 +1629,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/kl52pdq3em6culvoe8u8u/AD21vDSD0Jqj17nBWglMMOA?rlkey=lzjn0qle2qftx99q4yw0qpz4g&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/kl52pdq3em6culvoe8u8u/AD21vDSD0Jqj17nBWglMMOA?rlkey=lzjn0qle2qftx99q4yw0qpz4g&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-141.jpg"
     },
     {
       "id": "142",
@@ -1643,7 +1643,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/p6mf3av5l2mbnxtym0ykd/AJKI7giEqeox7jI5oDoKTWk?rlkey=szy26aipwyv25k8krn1aiokds&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/p6mf3av5l2mbnxtym0ykd/AJKI7giEqeox7jI5oDoKTWk?rlkey=szy26aipwyv25k8krn1aiokds&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-142.jpg"
     },
     {
       "id": "145",
@@ -1657,7 +1657,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7pwql2tk3egfc4c8ou22e/AOfwVnvbbezHxR5t7e9V1Rs?rlkey=fvzat2bypkcv7j8qqrdsgdwvk&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7pwql2tk3egfc4c8ou22e/AOfwVnvbbezHxR5t7e9V1Rs?rlkey=fvzat2bypkcv7j8qqrdsgdwvk&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-145.jpg"
     },
     {
       "id": "147",
@@ -1671,7 +1671,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/kkq87e05k8pd4obrjhq5w/AHAIvG5D_SRJItbiVSfut3I?rlkey=zzh4ys4nlb5muc8fpwzose6z8&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/kkq87e05k8pd4obrjhq5w/AHAIvG5D_SRJItbiVSfut3I?rlkey=zzh4ys4nlb5muc8fpwzose6z8&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-147.jpg"
     },
     {
       "id": "148",
@@ -1685,7 +1685,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4ty682gk1brt8ddype54r/AP0fCABI_Po6rFIyA14lbys?rlkey=zysjc8u9u58u24j4kxcrmh42m&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4ty682gk1brt8ddype54r/AP0fCABI_Po6rFIyA14lbys?rlkey=zysjc8u9u58u24j4kxcrmh42m&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-148.jpg"
     },
     {
       "id": "150",
@@ -1699,7 +1699,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/z577uoibdh2iyxdf6xv11/ALglfaTgSfOnnwV2MKy1JGc?rlkey=39i7u8paex0olkxd42umdvcun&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/z577uoibdh2iyxdf6xv11/ALglfaTgSfOnnwV2MKy1JGc?rlkey=39i7u8paex0olkxd42umdvcun&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-150.jpg"
     },
     {
       "id": "156",
@@ -1713,7 +1713,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/tkluz2z2h8fdz23fq0a04/ANFF83_fdTHUxkYV_4G59Yo?rlkey=2eiin8i3xvn6pwyocmvddgo20&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/tkluz2z2h8fdz23fq0a04/ANFF83_fdTHUxkYV_4G59Yo?rlkey=2eiin8i3xvn6pwyocmvddgo20&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-156.jpg"
     },
     {
       "id": "157",
@@ -1727,7 +1727,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/qgufzp6alnm1hh7hsjvow/AEFYwhFE38R2bTVOObVsBE0?rlkey=7a8lm0tdwog2mfy28amoiyyia&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/qgufzp6alnm1hh7hsjvow/AEFYwhFE38R2bTVOObVsBE0?rlkey=7a8lm0tdwog2mfy28amoiyyia&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-157.jpg"
     },
     {
       "id": "184",
@@ -1741,7 +1741,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fmnvi6qklv5kxxvzy7eg8/AIIQcT01Q14J_AZ--V0PLY4?rlkey=8bcxs1xer0joewd9lxfe2s0mb&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fmnvi6qklv5kxxvzy7eg8/AIIQcT01Q14J_AZ--V0PLY4?rlkey=8bcxs1xer0joewd9lxfe2s0mb&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-184.jpg"
     },
     {
       "id": "197",
@@ -1755,7 +1755,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ysnmvmgf92ejacbvk0ul7/AIScxWL9Yg-51LZAFT6dCQA?rlkey=zaxejl3ojqobliy96d6gtqrx7&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ysnmvmgf92ejacbvk0ul7/AIScxWL9Yg-51LZAFT6dCQA?rlkey=zaxejl3ojqobliy96d6gtqrx7&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-197.jpg"
     },
     {
       "id": "204",
@@ -1769,7 +1769,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/k7wn64hy4hypynys2ygqi/ADC8HpvtAxJHwFrwj0cs4wk?rlkey=j9m0f0r14f8oggsktofexmee2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/k7wn64hy4hypynys2ygqi/ADC8HpvtAxJHwFrwj0cs4wk?rlkey=j9m0f0r14f8oggsktofexmee2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-204.jpg"
     },
     {
       "id": "208",
@@ -1783,7 +1783,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/590slbaifym78q12w25i4/AHsoFTRmuk_sxyQ7z1D-pcg?rlkey=f4voqyw71zia963e8jyy4nmui&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/590slbaifym78q12w25i4/AHsoFTRmuk_sxyQ7z1D-pcg?rlkey=f4voqyw71zia963e8jyy4nmui&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-208.jpg"
     },
     {
       "id": "213",
@@ -1797,7 +1797,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/42wolbdx36pqipzzk2ljq/ABTWsdsBw6MCBin0NMpMKuo?rlkey=hgxp5gjgm0keix0w9hcgljme4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/42wolbdx36pqipzzk2ljq/ABTWsdsBw6MCBin0NMpMKuo?rlkey=hgxp5gjgm0keix0w9hcgljme4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-213.jpg"
     },
     {
       "id": "214",
@@ -1811,7 +1811,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fx6mqoclq2xrwwhss8q99/AJUg2ouqzWoMX6A0T1zN9rA?rlkey=nhtb9xgemhe1njvpy84wn75xe&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fx6mqoclq2xrwwhss8q99/AJUg2ouqzWoMX6A0T1zN9rA?rlkey=nhtb9xgemhe1njvpy84wn75xe&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-214.jpg"
     },
     {
       "id": "215",
@@ -1825,7 +1825,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/wvbb9bxv63hbti1kdiaxd/AM8YYRV5yz5DQy-i43zxJY4?rlkey=3t5pgcmfiexxmy0sysd4zj498&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/wvbb9bxv63hbti1kdiaxd/AM8YYRV5yz5DQy-i43zxJY4?rlkey=3t5pgcmfiexxmy0sysd4zj498&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-215.jpg"
     },
     {
       "id": "216",
@@ -1839,7 +1839,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/gwqgfi7kp5zpa8215tw71/ANJDL_nDl54kC-dgqkdioOY?rlkey=q6v0har304d9gwjbfwby3ctgj&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/gwqgfi7kp5zpa8215tw71/ANJDL_nDl54kC-dgqkdioOY?rlkey=q6v0har304d9gwjbfwby3ctgj&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-216.jpg"
     },
     {
       "id": "217",
@@ -1853,7 +1853,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/1yht9ynux6xqtgprw44x8/AMvdq7KPN70VSocTxpmSGWg?rlkey=ajfrwxjzfbayt0n94drwajp8a&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/1yht9ynux6xqtgprw44x8/AMvdq7KPN70VSocTxpmSGWg?rlkey=ajfrwxjzfbayt0n94drwajp8a&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-217.jpg"
     },
     {
       "id": "219",
@@ -1867,7 +1867,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/q2iygrn9xzmca61s8z3f5/AACPgYpae64_xgpj6UDGtME?rlkey=h2yyh720z3q6i3icfd49cmzne&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/q2iygrn9xzmca61s8z3f5/AACPgYpae64_xgpj6UDGtME?rlkey=h2yyh720z3q6i3icfd49cmzne&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-219.jpg"
     },
     {
       "id": "221",
@@ -1881,7 +1881,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/3hpl0xynhka1jv7l744vt/AL_MGOPzGph1Cq6UZbpd-Pg?rlkey=re29hg5h6muhf1m3646hkd9hq&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/3hpl0xynhka1jv7l744vt/AL_MGOPzGph1Cq6UZbpd-Pg?rlkey=re29hg5h6muhf1m3646hkd9hq&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-221.jpg"
     },
     {
       "id": "223",
@@ -1895,7 +1895,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ipkk8cgb1jkdrla2654v3/AL3LCLv3zWwR5RsWodIj6-s?rlkey=akk0u2ynf95a80q8xlr2q3woy&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ipkk8cgb1jkdrla2654v3/AL3LCLv3zWwR5RsWodIj6-s?rlkey=akk0u2ynf95a80q8xlr2q3woy&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-223.jpg"
     },
     {
       "id": "224",
@@ -1909,7 +1909,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/0v9479hdb5ajm6kag5qsn/ANh-BoyFeEhxg2oMvLq5JWQ?rlkey=04au7qyxz03fz2d8jof16nghd&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/0v9479hdb5ajm6kag5qsn/ANh-BoyFeEhxg2oMvLq5JWQ?rlkey=04au7qyxz03fz2d8jof16nghd&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-224.jpg"
     },
     {
       "id": "228",
@@ -1923,7 +1923,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7ia3g6kz3v95ctl7xv21p/AD2kyxjcmmRo5aWHiecFE0o?rlkey=8m63f81zv56rx88eozvwsr1qw&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7ia3g6kz3v95ctl7xv21p/AD2kyxjcmmRo5aWHiecFE0o?rlkey=8m63f81zv56rx88eozvwsr1qw&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-228.jpg"
     },
     {
       "id": "233",
@@ -1937,7 +1937,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/rv9bnmtipv864mognt2fw/ALRZYwG1XAis0f54wSkpfsM?rlkey=vfl70pn3mfqmnrl4otl9m9raj&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/rv9bnmtipv864mognt2fw/ALRZYwG1XAis0f54wSkpfsM?rlkey=vfl70pn3mfqmnrl4otl9m9raj&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-233.jpg"
     },
     {
       "id": "236",
@@ -1951,7 +1951,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/e5dnln1sg16ffz6jupkw1/AEX5d4AthVRjvpuIzxPh-bQ?rlkey=yqsdog64su2of46ayxdvze4g1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/e5dnln1sg16ffz6jupkw1/AEX5d4AthVRjvpuIzxPh-bQ?rlkey=yqsdog64su2of46ayxdvze4g1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-236.jpg"
     },
     {
       "id": "239",
@@ -1965,7 +1965,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/sqrgdxbg6yicd3ylws71z/ANCjQ9g26Dj4riYIF1zRaQM?rlkey=cwwea8euqq7g047c0ssay7qt2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/sqrgdxbg6yicd3ylws71z/ANCjQ9g26Dj4riYIF1zRaQM?rlkey=cwwea8euqq7g047c0ssay7qt2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-239.jpg"
     },
     {
       "id": "242",
@@ -1979,7 +1979,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ip13kcrdagwo2im4saoks/AHEWKWMYnRKNfKaJ-hQJpoY?rlkey=ysxyrvb1he20fupm273hnvmkc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ip13kcrdagwo2im4saoks/AHEWKWMYnRKNfKaJ-hQJpoY?rlkey=ysxyrvb1he20fupm273hnvmkc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-242.jpg"
     },
     {
       "id": "243",
@@ -1993,7 +1993,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/oc4doguymfohnbhhx7s4f/AD8dkqB2I6YpaYnm_1GOgcM?rlkey=y2yc727qlvl7tn9bty0mhzzby&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/oc4doguymfohnbhhx7s4f/AD8dkqB2I6YpaYnm_1GOgcM?rlkey=y2yc727qlvl7tn9bty0mhzzby&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-243.jpg"
     },
     {
       "id": "247",
@@ -2007,7 +2007,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/pizfo22iigrnxe3hbdcy1/AAB777BXIyxkqWq7RWLrTz8?rlkey=65fp8g40hjkejdwsde01dvts5&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/pizfo22iigrnxe3hbdcy1/AAB777BXIyxkqWq7RWLrTz8?rlkey=65fp8g40hjkejdwsde01dvts5&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-247.jpg"
     },
     {
       "id": "248",
@@ -2021,7 +2021,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/3s46tekhm203qhvg0vtjo/ABhyaS7acTvoCdjXFJRvVsY?rlkey=bpju3f7qnm8ept2hykorhxexa&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/3s46tekhm203qhvg0vtjo/ABhyaS7acTvoCdjXFJRvVsY?rlkey=bpju3f7qnm8ept2hykorhxexa&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-248.jpg"
     },
     {
       "id": "249",
@@ -2035,7 +2035,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/rbw4dlullestc6forz3on/APu5KdbQn3aPQ8RTo9IUAUY?rlkey=mtk43ze894l0kezi9v8gkyn4j&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/rbw4dlullestc6forz3on/APu5KdbQn3aPQ8RTo9IUAUY?rlkey=mtk43ze894l0kezi9v8gkyn4j&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-249.jpg"
     },
     {
       "id": "256",
@@ -2049,7 +2049,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7zjasu2xn19k4patil4ev/AAotBTkfR8xXGs5RKtw0kB4?rlkey=425560qyza2zbyscmdoa6ltm8&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7zjasu2xn19k4patil4ev/AAotBTkfR8xXGs5RKtw0kB4?rlkey=425560qyza2zbyscmdoa6ltm8&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-256.jpg"
     },
     {
       "id": "257",
@@ -2063,7 +2063,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ksukwcofapnv6dfyhif9h/AKyd8qgS9VTkfYDeyjLT0xs?rlkey=r0e3fwd37pwja85eiwh3z1yrk&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ksukwcofapnv6dfyhif9h/AKyd8qgS9VTkfYDeyjLT0xs?rlkey=r0e3fwd37pwja85eiwh3z1yrk&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-257.jpg"
     },
     {
       "id": "259",
@@ -2077,7 +2077,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/710952tpw7igpoo3nirui/AO7lPSrtYpyw8wE8XZxTWXA?rlkey=1xkszmvia39djtf5jw5dv4k4j&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/710952tpw7igpoo3nirui/AO7lPSrtYpyw8wE8XZxTWXA?rlkey=1xkszmvia39djtf5jw5dv4k4j&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-259.jpg"
     },
     {
       "id": "262",
@@ -2091,7 +2091,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4nnewce0t3fw1tzdot15r/AHu84srtWKyBfuGdfj-0BR8?rlkey=pbp7uj7w0rgnwu4f77ic9x2io&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4nnewce0t3fw1tzdot15r/AHu84srtWKyBfuGdfj-0BR8?rlkey=pbp7uj7w0rgnwu4f77ic9x2io&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-262.jpg"
     },
     {
       "id": "264",
@@ -2105,7 +2105,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/wonxbdyxz6nuiwzit5eij/ADjGCmUH3nYBDHhSCWUX19g?rlkey=cnuu0zcusxztsrabut5wu1byn&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/wonxbdyxz6nuiwzit5eij/ADjGCmUH3nYBDHhSCWUX19g?rlkey=cnuu0zcusxztsrabut5wu1byn&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-264.jpg"
     },
     {
       "id": "265",
@@ -2119,7 +2119,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4wyqhwbunok55twdwl7qd/ABbK2RaFYWl8q_sY8Ix2FUw?rlkey=po9jlq5ir8pki6yuqu5wojll4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4wyqhwbunok55twdwl7qd/ABbK2RaFYWl8q_sY8Ix2FUw?rlkey=po9jlq5ir8pki6yuqu5wojll4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-265.jpg"
     },
     {
       "id": "267",
@@ -2133,7 +2133,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/z1piczh39g8mpqr06me5j/ALxeXNQsdkQ-cg_VStPUOcs?rlkey=0sicapdx9bkjjh13rntoc9dwu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/z1piczh39g8mpqr06me5j/ALxeXNQsdkQ-cg_VStPUOcs?rlkey=0sicapdx9bkjjh13rntoc9dwu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-267.jpg"
     },
     {
       "id": "268",
@@ -2147,7 +2147,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/zvlwqt4gmeuwii5vkglms/ABbhB9AXOUxa7A_PzPFd8Ug?rlkey=6ea6u0at0y7z5tyarw6ztqmb3&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/zvlwqt4gmeuwii5vkglms/ABbhB9AXOUxa7A_PzPFd8Ug?rlkey=6ea6u0at0y7z5tyarw6ztqmb3&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-268.jpg"
     },
     {
       "id": "269",
@@ -2161,7 +2161,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/05ahg25yija0motis0h9v/ALOifDYgDuEVEV-TOBBL3GQ?rlkey=xsiygty47k4rqwt620muddvss&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/05ahg25yija0motis0h9v/ALOifDYgDuEVEV-TOBBL3GQ?rlkey=xsiygty47k4rqwt620muddvss&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-269.jpg"
     },
     {
       "id": "269-2",
@@ -2175,7 +2175,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/mk3rkatwd2asbtzr9pcj8/ACJ3VCqKvhwyK2m2gSoqVW8?rlkey=xive4f57uv328ptxt2q5j726a&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/mk3rkatwd2asbtzr9pcj8/ACJ3VCqKvhwyK2m2gSoqVW8?rlkey=xive4f57uv328ptxt2q5j726a&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-269-2.jpg"
     },
     {
       "id": "270",
@@ -2189,7 +2189,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/homv4wjge2dt8sovhduqz/AGvrNzWcUOIl8XJfjXvZTR0?rlkey=wv04cz41borrvmrsw8g0zzu3s&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/homv4wjge2dt8sovhduqz/AGvrNzWcUOIl8XJfjXvZTR0?rlkey=wv04cz41borrvmrsw8g0zzu3s&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-270.jpg"
     },
     {
       "id": "270-2",
@@ -2203,7 +2203,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/cn1bitq0jnki7xl5wiga2/APCP4Z56SRKzLJbfJs8Ho9E?rlkey=yw0vgvlat6sthoaam7txr6tnm&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/cn1bitq0jnki7xl5wiga2/APCP4Z56SRKzLJbfJs8Ho9E?rlkey=yw0vgvlat6sthoaam7txr6tnm&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-270-2.jpg"
     },
     {
       "id": "271",
@@ -2217,7 +2217,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/qvi7fp9dvbfn4rq88k760/AAL8Hci_8g-KAiO2SwBlaBk?rlkey=ealfj1w4rerhzh40dxap8aflq&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/qvi7fp9dvbfn4rq88k760/AAL8Hci_8g-KAiO2SwBlaBk?rlkey=ealfj1w4rerhzh40dxap8aflq&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-271.jpg"
     },
     {
       "id": "271-2",
@@ -2231,7 +2231,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/t18b951hddwscmblmoeez/AO4-58cvoco4_HZvF8Q53cg?rlkey=jmh2j90mxbsu68u82kxu3xbdn&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/t18b951hddwscmblmoeez/AO4-58cvoco4_HZvF8Q53cg?rlkey=jmh2j90mxbsu68u82kxu3xbdn&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-271-2.jpg"
     },
     {
       "id": "272",
@@ -2245,7 +2245,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/l77oylguhsu5kmnxf3699/AElv_XoEcI7Y5ABPdb1Jc3I?rlkey=gw4bo6ddl9csh0xq59wh4ae3d&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/l77oylguhsu5kmnxf3699/AElv_XoEcI7Y5ABPdb1Jc3I?rlkey=gw4bo6ddl9csh0xq59wh4ae3d&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-272.jpg"
     },
     {
       "id": "272-2",
@@ -2259,7 +2259,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/kqispuip3mpyixtuufydz/AJPpaSLRh_uWdXbwwazOrMY?rlkey=nrrc9kix1cjo2xecn1wyezbw4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/kqispuip3mpyixtuufydz/AJPpaSLRh_uWdXbwwazOrMY?rlkey=nrrc9kix1cjo2xecn1wyezbw4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-272-2.jpg"
     },
     {
       "id": "273",
@@ -2273,7 +2273,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/y4v6pl4dnh5etrle104lh/AHR3FxhGrrNGiZrIiVZsZkY?rlkey=i3kziy2jqfjteu70upv3253ox&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/y4v6pl4dnh5etrle104lh/AHR3FxhGrrNGiZrIiVZsZkY?rlkey=i3kziy2jqfjteu70upv3253ox&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-273.jpg"
     },
     {
       "id": "274",
@@ -2287,7 +2287,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/221zp3po4yq8d22ukat0y/ACEFA2GoOfA7DoUqjtUiG8U?rlkey=todj2ak88yen12xj24bklpdn1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/221zp3po4yq8d22ukat0y/ACEFA2GoOfA7DoUqjtUiG8U?rlkey=todj2ak88yen12xj24bklpdn1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-274.jpg"
     },
     {
       "id": "276",
@@ -2301,7 +2301,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/rvtympeky8oi9h2y5xjh8/AEImsvb256TgiglnRErGefk?rlkey=bxenyvpvpfct6us4gb6a002ze&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/rvtympeky8oi9h2y5xjh8/AEImsvb256TgiglnRErGefk?rlkey=bxenyvpvpfct6us4gb6a002ze&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-276.jpg"
     },
     {
       "id": "280",
@@ -2315,7 +2315,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/l8nygmae242sg1l92qf54/AHGMLNxrBOf6p9gmvoPDlYg?rlkey=bvt8knsp89e2zo6z82fz5ya7s&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/l8nygmae242sg1l92qf54/AHGMLNxrBOf6p9gmvoPDlYg?rlkey=bvt8knsp89e2zo6z82fz5ya7s&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-280.jpg"
     },
     {
       "id": "285",
@@ -2329,7 +2329,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ybu0vmsdf4jp2l7602tac/AJBu1dGW4jk7Jo_rRS5hILo?rlkey=4gpw6tvjxo2eu6z136quazumw&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ybu0vmsdf4jp2l7602tac/AJBu1dGW4jk7Jo_rRS5hILo?rlkey=4gpw6tvjxo2eu6z136quazumw&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-285.jpg"
     },
     {
       "id": "287",
@@ -2343,7 +2343,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6ppu8w7vjy6ffronajx1y/AFwk-DGgcs5-6te2CNA0-IA?rlkey=uvallzxs8wgiqiwqhxzx52o12&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6ppu8w7vjy6ffronajx1y/AFwk-DGgcs5-6te2CNA0-IA?rlkey=uvallzxs8wgiqiwqhxzx52o12&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-287.jpg"
     },
     {
       "id": "289",
@@ -2357,7 +2357,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/64uoak77nyvkd6kqj0icm/APEZvB3TMqyPF9QpRoGrMLs?rlkey=lrpytb9uakxe06evhx7vytxcc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/64uoak77nyvkd6kqj0icm/APEZvB3TMqyPF9QpRoGrMLs?rlkey=lrpytb9uakxe06evhx7vytxcc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-289.jpg"
     },
     {
       "id": "290",
@@ -2371,7 +2371,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/840nxmnrl6wlrj2slyedh/AJ4XTr3W94fIoH_WawgAoBM?rlkey=fnmh97g17b51jyy4gx8r8jfet&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/840nxmnrl6wlrj2slyedh/AJ4XTr3W94fIoH_WawgAoBM?rlkey=fnmh97g17b51jyy4gx8r8jfet&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-290.jpg"
     },
     {
       "id": "293",
@@ -2385,7 +2385,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/47hsh9x1elp0psqwo282a/AGgA3DGVRfxY0FPWW_tC5uw?rlkey=kmdkla4g1q7b1w9hkhhl1dfn1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/47hsh9x1elp0psqwo282a/AGgA3DGVRfxY0FPWW_tC5uw?rlkey=kmdkla4g1q7b1w9hkhhl1dfn1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-293.jpg"
     },
     {
       "id": "295",
@@ -2399,7 +2399,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/au6ytg7gj8petpqxfi4dr/AG3bQ_JjZ1zRNZt1AYGBwok?rlkey=8kbg9og1ec2czo4guln4hgr9p&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/au6ytg7gj8petpqxfi4dr/AG3bQ_JjZ1zRNZt1AYGBwok?rlkey=8kbg9og1ec2czo4guln4hgr9p&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-295.jpg"
     },
     {
       "id": "333",
@@ -2413,7 +2413,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/lfultd4btpne9djk5r8z5/AHZXq4wmibu25kAak1XsKd8?rlkey=qbkdqockhg84mv0bwxxm6jgkf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/lfultd4btpne9djk5r8z5/AHZXq4wmibu25kAak1XsKd8?rlkey=qbkdqockhg84mv0bwxxm6jgkf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-333.jpg"
     },
     {
       "id": "585",
@@ -2427,7 +2427,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ffzagid4nfnn9ec17540u/ABukqJmE2QsI6XY0jQlkejw?rlkey=gcu96fsp30r86wyoy7aa95abd&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ffzagid4nfnn9ec17540u/ABukqJmE2QsI6XY0jQlkejw?rlkey=gcu96fsp30r86wyoy7aa95abd&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-585.jpg"
     },
     {
       "id": "600",
@@ -2441,7 +2441,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/rc22dqahbx8d78bgrs2dh/ANDFUwayvQmOQG3NH-B-caA?rlkey=ptpvo04j0qwy33rxu4hju245q&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/rc22dqahbx8d78bgrs2dh/ANDFUwayvQmOQG3NH-B-caA?rlkey=ptpvo04j0qwy33rxu4hju245q&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-600.jpg"
     },
     {
       "id": "603",
@@ -2455,7 +2455,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/9wnfd1rtcum0h6aaq9qyc/AESRX5VntxvDI6q8zMMmiOQ?rlkey=9eiw8lskclc94l781y89n6agp&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/9wnfd1rtcum0h6aaq9qyc/AESRX5VntxvDI6q8zMMmiOQ?rlkey=9eiw8lskclc94l781y89n6agp&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-603-d1a99a38d991.jpg"
     },
     {
       "id": "604",
@@ -2469,7 +2469,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/bk0oxg5y73t5doxpjreab/ALFvwfTsqqCNDmWmEW8uK4Y?rlkey=xay2gxbpzoo73cnsidfbrrwjq&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/bk0oxg5y73t5doxpjreab/ALFvwfTsqqCNDmWmEW8uK4Y?rlkey=xay2gxbpzoo73cnsidfbrrwjq&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-604-d584167923e3.jpg"
     },
     {
       "id": "607",
@@ -2483,7 +2483,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fpemb4k659288m2xzlrip/ACeN7hQzQ1mKkc0Ghc20xLY?rlkey=r0w1yeqdvlifp69f9uckqxc0c&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fpemb4k659288m2xzlrip/ACeN7hQzQ1mKkc0Ghc20xLY?rlkey=r0w1yeqdvlifp69f9uckqxc0c&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-607.jpg"
     },
     {
       "id": "608",
@@ -2497,7 +2497,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/k9wxmtiynj0weonsu6ump/AIrcZDodun-sYKH8wtXr8-g?rlkey=qwomgrdx3rqy75io9ojwl885m&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/k9wxmtiynj0weonsu6ump/AIrcZDodun-sYKH8wtXr8-g?rlkey=qwomgrdx3rqy75io9ojwl885m&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-608.jpg"
     },
     {
       "id": "653",
@@ -2511,7 +2511,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4ipy3qr6medz7c3xu1w2n/AMnW_IxCmm4X0lPaHfBpMkk?rlkey=h0jx5fr2lywlef8qgzl7vfwgz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4ipy3qr6medz7c3xu1w2n/AMnW_IxCmm4X0lPaHfBpMkk?rlkey=h0jx5fr2lywlef8qgzl7vfwgz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-653-c57ea2e219df.jpg"
     },
     {
       "id": "673",
@@ -2525,7 +2525,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/eg1t8yiro5fiiez59nues/AOALdGbC8rwAeTS3GU0d5W0?rlkey=k4lmg8nom122f96k4u2hmdtcz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/eg1t8yiro5fiiez59nues/AOALdGbC8rwAeTS3GU0d5W0?rlkey=k4lmg8nom122f96k4u2hmdtcz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-673.jpg"
     },
     {
       "id": "679",
@@ -2539,7 +2539,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/bwfwigvv6r50w7tc8lw34/AHvuCc-SFF0dprSm8FY1piw?rlkey=ob8nf33xr5uogp8sqljttvrw7&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/bwfwigvv6r50w7tc8lw34/AHvuCc-SFF0dprSm8FY1piw?rlkey=ob8nf33xr5uogp8sqljttvrw7&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-679.jpg"
     },
     {
       "id": "D-M-S-5",
@@ -2553,7 +2553,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fr411j051kwju6lidrejr/AFtn--fDNucjsms1I19fmwk?rlkey=p17cwbyrjzbiawuslvh1bogyr&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fr411j051kwju6lidrejr/AFtn--fDNucjsms1I19fmwk?rlkey=p17cwbyrjzbiawuslvh1bogyr&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-d-m-s-5.jpg"
     },
     {
       "id": "D001",
@@ -2567,7 +2567,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/q20wuamm0o47oea23ppij/AH32cIriA4IPHdcXPfOk6l4?rlkey=m97foe1di3kh74oa6obs4axoj&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/q20wuamm0o47oea23ppij/AH32cIriA4IPHdcXPfOk6l4?rlkey=m97foe1di3kh74oa6obs4axoj&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-d001.jpg"
     },
     {
       "id": "no label",
@@ -2581,7 +2581,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/nevrs1iet5lr1nwgvho8f/AJLPkYTkSY4HqN4D0Oh1cqk?rlkey=efxosm99eevxxii0ml0t03a9s&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/nevrs1iet5lr1nwgvho8f/AJLPkYTkSY4HqN4D0Oh1cqk?rlkey=efxosm99eevxxii0ml0t03a9s&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-no-label.jpg"
     },
     {
       "id": "no label 2",
@@ -2595,7 +2595,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6yckqo3b3zxe0jfdhm02m/ABljWjjdGX68J66sX_zIBXA?rlkey=nnb8cvgawabysqbwcv28iapxu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6yckqo3b3zxe0jfdhm02m/ABljWjjdGX68J66sX_zIBXA?rlkey=nnb8cvgawabysqbwcv28iapxu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-no-label-2.jpg"
     },
     {
       "id": "RA 13-18",
@@ -2609,7 +2609,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/rsi0bpzqhvi6ml9xbzgqm/AIs4Qttbh7C3oC2mi8Cg-8c?rlkey=p3fq6o4e55z1u2doptv72wcm2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/rsi0bpzqhvi6ml9xbzgqm/AIs4Qttbh7C3oC2mi8Cg-8c?rlkey=p3fq6o4e55z1u2doptv72wcm2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra-13-18.jpg"
     },
     {
       "id": "RA 13-44",
@@ -2623,7 +2623,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/03wucmobcpmldg28xdnqo/AH3tpSO4rubA08mm4VR-nqQ?rlkey=6nke14bmhbhay0qgmeip8ep04&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/03wucmobcpmldg28xdnqo/AH3tpSO4rubA08mm4VR-nqQ?rlkey=6nke14bmhbhay0qgmeip8ep04&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra-13-44.jpg"
     },
     {
       "id": "1A",
@@ -2637,7 +2637,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/uo4hg0xv5wnsmsa0enpjp/AE3JyzXjPyQtJYWhR1sAzGw?rlkey=rykuic9seld3v783tz04oet9l&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/uo4hg0xv5wnsmsa0enpjp/AE3JyzXjPyQtJYWhR1sAzGw?rlkey=rykuic9seld3v783tz04oet9l&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-1a.jpg"
     },
     {
       "id": "007",
@@ -2651,7 +2651,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/oj4jxqwqz4qy14mjc8t83/ABQh_L-uln5k71jf0i5WNXo?rlkey=d4klznii48ghb6vyh90xkgh72&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/oj4jxqwqz4qy14mjc8t83/ABQh_L-uln5k71jf0i5WNXo?rlkey=d4klznii48ghb6vyh90xkgh72&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-007.jpg"
     },
     {
       "id": "008",
@@ -2665,7 +2665,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/yiubbpkwrphzzppctfoqr/ADS6lt7DrXo6mcCJNt2i_kE?rlkey=8dkjwbo5m2zztaqeng7wzy3r2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/yiubbpkwrphzzppctfoqr/ADS6lt7DrXo6mcCJNt2i_kE?rlkey=8dkjwbo5m2zztaqeng7wzy3r2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-008.jpg"
     },
     {
       "id": "011",
@@ -2679,7 +2679,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ri6gexefjfqo0igavpgro/ADfsQ1e5oC7NRdTfFKE5TfQ?rlkey=7tdnd2ejxszwi0id4dqyybmyp&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ri6gexefjfqo0igavpgro/ADfsQ1e5oC7NRdTfFKE5TfQ?rlkey=7tdnd2ejxszwi0id4dqyybmyp&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-011.jpg"
     },
     {
       "id": "012",
@@ -2693,7 +2693,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/gc3bzwrg8ed8by0hzu26c/ANBOLUH7i9IRDAoageYqKh4?rlkey=hae50t9vwikhzl48r169tvkpb&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/gc3bzwrg8ed8by0hzu26c/ANBOLUH7i9IRDAoageYqKh4?rlkey=hae50t9vwikhzl48r169tvkpb&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-012.jpg"
     },
     {
       "id": "013",
@@ -2707,7 +2707,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/pyupn4lfq70p9anb61c3t/AFvLcPbakfqp0YvohCqYWJ4?rlkey=zxxcuvapbhsomuig607yrmtx1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/pyupn4lfq70p9anb61c3t/AFvLcPbakfqp0YvohCqYWJ4?rlkey=zxxcuvapbhsomuig607yrmtx1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-013.jpg"
     },
     {
       "id": "014",
@@ -2721,7 +2721,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/st8fu4nlfee2freyyip36/AP7r6gYSUJhsedZNwMDJZdo?rlkey=g98wwjfy4w6ne2ykhlttio7j5&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/st8fu4nlfee2freyyip36/AP7r6gYSUJhsedZNwMDJZdo?rlkey=g98wwjfy4w6ne2ykhlttio7j5&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-014.jpg"
     },
     {
       "id": "017",
@@ -2735,7 +2735,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/1leo2njxdiard53692izs/AC936fwnLYN6d__bp-g-_SU?rlkey=dyq6b3lt23iujdiriu0q6gwsc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/1leo2njxdiard53692izs/AC936fwnLYN6d__bp-g-_SU?rlkey=dyq6b3lt23iujdiriu0q6gwsc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-017.jpg"
     },
     {
       "id": "019",
@@ -2749,7 +2749,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/k5qesd0wuaw63u5kjx09g/AGKUzWqZrJctwWakBnYKek8?rlkey=5g8b06lqgs532wsknj339lyq1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/k5qesd0wuaw63u5kjx09g/AGKUzWqZrJctwWakBnYKek8?rlkey=5g8b06lqgs532wsknj339lyq1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-019.jpg"
     },
     {
       "id": "20",
@@ -2763,7 +2763,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7mrbvm3cf99607rx721pu/AEJvOWPqP4Oet5Y-KS2Filk?rlkey=vy7yz5ll0r1jnwfd5oymy2jiw&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7mrbvm3cf99607rx721pu/AEJvOWPqP4Oet5Y-KS2Filk?rlkey=vy7yz5ll0r1jnwfd5oymy2jiw&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-20.jpg"
     },
     {
       "id": "21",
@@ -2777,7 +2777,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/at7yzcjgtz9g9ufz3adsn/AHgNlXlFEhSV64kfkqEwuGc?rlkey=p8c4th0l7hehdqa17b2vkahdf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/at7yzcjgtz9g9ufz3adsn/AHgNlXlFEhSV64kfkqEwuGc?rlkey=p8c4th0l7hehdqa17b2vkahdf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-21.jpg"
     },
     {
       "id": "23",
@@ -2791,7 +2791,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/yxk3k25xtni4u6l3i9cns/AKBap28RCES8nZeyGW31n1Y?rlkey=huk9py5fsnwtgsb7esrzgjj5c&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/yxk3k25xtni4u6l3i9cns/AKBap28RCES8nZeyGW31n1Y?rlkey=huk9py5fsnwtgsb7esrzgjj5c&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-23.jpg"
     },
     {
       "id": "026",
@@ -2805,7 +2805,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/83i1eg2s5oxlpgvplvuk0/ABIFZ10udfMIYbhVa6tXEmw?rlkey=38ep288ea2emwqp3ybc860h0z&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/83i1eg2s5oxlpgvplvuk0/ABIFZ10udfMIYbhVa6tXEmw?rlkey=38ep288ea2emwqp3ybc860h0z&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-026.jpg"
     },
     {
       "id": "027",
@@ -2819,7 +2819,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/nf9qbcban8snuu5shkfp1/APzhonZaE9K79UX8jraknFA?rlkey=v9c2ofu06wduynhjm6pvqa8x5&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/nf9qbcban8snuu5shkfp1/APzhonZaE9K79UX8jraknFA?rlkey=v9c2ofu06wduynhjm6pvqa8x5&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-027.jpg"
     },
     {
       "id": "028",
@@ -2833,7 +2833,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/337mp53gpfcp4vvs8q1mf/APs5whYP8QqgoPBxMTgrwB0?rlkey=t1p046agukuw2whrfsn0hr170&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/337mp53gpfcp4vvs8q1mf/APs5whYP8QqgoPBxMTgrwB0?rlkey=t1p046agukuw2whrfsn0hr170&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-028.jpg"
     },
     {
       "id": "029",
@@ -2847,7 +2847,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ftw2r2yk9x04srb4qy6hb/AMKvhBzsI1ddiVG-EQB6imw?rlkey=mmb1l5z49cmwewm1n6ne79t1l&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ftw2r2yk9x04srb4qy6hb/AMKvhBzsI1ddiVG-EQB6imw?rlkey=mmb1l5z49cmwewm1n6ne79t1l&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-029.jpg"
     },
     {
       "id": "30",
@@ -2861,7 +2861,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/3u25wf6kjjpq76h9ofy9w/AOQUkPSMSsmPiqYYJtzsNpI?rlkey=ifnbfafiwd2ro5wks8k1vkkil&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/3u25wf6kjjpq76h9ofy9w/AOQUkPSMSsmPiqYYJtzsNpI?rlkey=ifnbfafiwd2ro5wks8k1vkkil&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-30.jpg"
     },
     {
       "id": "31",
@@ -2875,7 +2875,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/35bt4hzy0s81hp37dv2dz/AO-LlZrKb0OqjTR-e9BUDXM?rlkey=gmwjrlg61up6k74woooxby5r6&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/35bt4hzy0s81hp37dv2dz/AO-LlZrKb0OqjTR-e9BUDXM?rlkey=gmwjrlg61up6k74woooxby5r6&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-31.jpg"
     },
     {
       "id": "034",
@@ -2889,7 +2889,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6ro1ntbk7k2i003bpuvg8/AH7CwkxucHXDKgc5rRhMbmI?rlkey=3ad6h1v580v9ou6ts7f9749yx&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6ro1ntbk7k2i003bpuvg8/AH7CwkxucHXDKgc5rRhMbmI?rlkey=3ad6h1v580v9ou6ts7f9749yx&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-034.jpg"
     },
     {
       "id": "037",
@@ -2903,7 +2903,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/1ig9meyh2ux2ijgjkqiqm/AHRlbiXbrsqKqpbSxjbu3oA?rlkey=ulo2xvx3a622iiywmja187epx&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/1ig9meyh2ux2ijgjkqiqm/AHRlbiXbrsqKqpbSxjbu3oA?rlkey=ulo2xvx3a622iiywmja187epx&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-037.jpg"
     },
     {
       "id": "44",
@@ -2917,7 +2917,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/b9br6snzqnn3u5x7giklw/ACmvEMl1FCAw8KpNXcBTnwk?rlkey=77djodk9301tz7r7bhi909wpt&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/b9br6snzqnn3u5x7giklw/ACmvEMl1FCAw8KpNXcBTnwk?rlkey=77djodk9301tz7r7bhi909wpt&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-44.jpg"
     },
     {
       "id": "048-07",
@@ -2931,7 +2931,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/y2jh7owjzwe3qltyl5ij7/ALBqkdBD-hbazcOkOCcSwwI?rlkey=drru0lb2pk4t30pqh8nmbu85v&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/y2jh7owjzwe3qltyl5ij7/ALBqkdBD-hbazcOkOCcSwwI?rlkey=drru0lb2pk4t30pqh8nmbu85v&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-048-07.jpg"
     },
     {
       "id": "049",
@@ -2945,7 +2945,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/mawz3problxle2rhdtjnv/AFv0EsDfJgNGe8GFvmAF59Y?rlkey=e1o8b28rypaerqh570w6ra9c2&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/mawz3problxle2rhdtjnv/AFv0EsDfJgNGe8GFvmAF59Y?rlkey=e1o8b28rypaerqh570w6ra9c2&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-049.jpg"
     },
     {
       "id": "050",
@@ -2959,7 +2959,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/u5fq9qo87axlx7grhpm66/ANQtieVIQb3A5C7fIjVeD_c?rlkey=3kjlpx90zvapv073irhvhlnxb&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/u5fq9qo87axlx7grhpm66/ANQtieVIQb3A5C7fIjVeD_c?rlkey=3kjlpx90zvapv073irhvhlnxb&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-050.jpg"
     },
     {
       "id": "051",
@@ -2973,7 +2973,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/t13fhjpgfmngb0rdr9ckr/AHIXPe2Bq-pRGpqHsvCse08?rlkey=gtts5bzo01n3332xecjw8ypnt&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/t13fhjpgfmngb0rdr9ckr/AHIXPe2Bq-pRGpqHsvCse08?rlkey=gtts5bzo01n3332xecjw8ypnt&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-051.jpg"
     },
     {
       "id": "052",
@@ -2987,7 +2987,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/kc72o3vl9bkj4f3q7ifh9/AH1nQJanfkMNRTqJsk1z0uM?rlkey=ztyfpq0dnr4pdfbgk3b0p6e0y&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/kc72o3vl9bkj4f3q7ifh9/AH1nQJanfkMNRTqJsk1z0uM?rlkey=ztyfpq0dnr4pdfbgk3b0p6e0y&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-052.jpg"
     },
     {
       "id": "54",
@@ -3001,7 +3001,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/dhsk273tvzix4bkwvqf39/AKrtUl2ombfcrVaQ5yCq47M?rlkey=1qvk10lhcquan9jfchyg26u6u&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/dhsk273tvzix4bkwvqf39/AKrtUl2ombfcrVaQ5yCq47M?rlkey=1qvk10lhcquan9jfchyg26u6u&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-54.jpg"
     },
     {
       "id": "57",
@@ -3015,7 +3015,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/shbvqg4twltc59bxf7r65/AFCIdDpQPR2W6gusqo4Lgqg?rlkey=xo734y56xuuc1y30ojl87tde7&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/shbvqg4twltc59bxf7r65/AFCIdDpQPR2W6gusqo4Lgqg?rlkey=xo734y56xuuc1y30ojl87tde7&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-57.jpg"
     },
     {
       "id": "58",
@@ -3029,7 +3029,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4my4fnlvyw0jecenlri5k/ABvS1jt5B4-cJr7V32gT0O4?rlkey=98pmuna0dvaguh6hiiqzsdjxs&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4my4fnlvyw0jecenlri5k/ABvS1jt5B4-cJr7V32gT0O4?rlkey=98pmuna0dvaguh6hiiqzsdjxs&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-58.jpg"
     },
     {
       "id": "60",
@@ -3043,7 +3043,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/yj46if8f774aatgs3ipq9/ANp4stARdieWn6_G0Zb6WaA?rlkey=c01af3z0eg7s75d6rucg04ukp&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/yj46if8f774aatgs3ipq9/ANp4stARdieWn6_G0Zb6WaA?rlkey=c01af3z0eg7s75d6rucg04ukp&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-60.jpg"
     },
     {
       "id": "065",
@@ -3057,7 +3057,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/0ur368c60y9s2794ehumg/ANH0hoKcVkZ-duOvxRbh47Y?rlkey=6gg1gyv8awr6s76a2md7aas0n&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/0ur368c60y9s2794ehumg/ANH0hoKcVkZ-duOvxRbh47Y?rlkey=6gg1gyv8awr6s76a2md7aas0n&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-065.jpg"
     },
     {
       "id": "068",
@@ -3071,7 +3071,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/fyk55jytnr6qu9dhoxrck/AMTx6qnXr34svCqB0zJjc1Q?rlkey=9ht0nrc4hfdq4qf4n68b5i84a&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/fyk55jytnr6qu9dhoxrck/AMTx6qnXr34svCqB0zJjc1Q?rlkey=9ht0nrc4hfdq4qf4n68b5i84a&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-068.jpg"
     },
     {
       "id": "069",
@@ -3085,7 +3085,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ja3vu5sdle8ofwdzu412o/AJwwFg-YAsr1dHbdUNkt2uI?rlkey=pavz2xzyg8ggmps5jgk940vjw&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ja3vu5sdle8ofwdzu412o/AJwwFg-YAsr1dHbdUNkt2uI?rlkey=pavz2xzyg8ggmps5jgk940vjw&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-069.jpg"
     },
     {
       "id": "070",
@@ -3099,7 +3099,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/oeyhea1qrfny9h5faeplp/ALmcsdZ7LX02p7rc7Wz9mXs?rlkey=8j5i254lx6m1zed2oly976gdj&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/oeyhea1qrfny9h5faeplp/ALmcsdZ7LX02p7rc7Wz9mXs?rlkey=8j5i254lx6m1zed2oly976gdj&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-070.jpg"
     },
     {
       "id": "73",
@@ -3113,7 +3113,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/sapk6l6vgoczdglz4ygyw/ALHeWM0Mt9km4Nc6U1qhGIg?rlkey=f47qqb61fmyjzjfc0a7lcuumz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/sapk6l6vgoczdglz4ygyw/ALHeWM0Mt9km4Nc6U1qhGIg?rlkey=f47qqb61fmyjzjfc0a7lcuumz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-73.jpg"
     },
     {
       "id": "089",
@@ -3127,7 +3127,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/xbes87qh7xg6n27x4bbzb/AFrek05OnNJNYJ5wBKcIMAM?rlkey=jhla89bswaktpofvy6c2lk8ca&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/xbes87qh7xg6n27x4bbzb/AFrek05OnNJNYJ5wBKcIMAM?rlkey=jhla89bswaktpofvy6c2lk8ca&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-089.jpg"
     },
     {
       "id": "108",
@@ -3141,7 +3141,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/86o9li0c0dp49dxsrv6ey/ACb2rsYDpD7FOBmNOQTnCpE?rlkey=oc0b69fjiazta4egeoj9xm4a4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/86o9li0c0dp49dxsrv6ey/ACb2rsYDpD7FOBmNOQTnCpE?rlkey=oc0b69fjiazta4egeoj9xm4a4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-108.jpg"
     },
     {
       "id": "111",
@@ -3155,7 +3155,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ve80gadg5yky57a8ytg0e/AEXx1tCmCRXJ_5pqDns7pa4?rlkey=pycd0cjr5locmzm7p5e6qgdq4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ve80gadg5yky57a8ytg0e/AEXx1tCmCRXJ_5pqDns7pa4?rlkey=pycd0cjr5locmzm7p5e6qgdq4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-111.jpg"
     },
     {
       "id": "113",
@@ -3169,7 +3169,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7mky7rlkrebg2wway07rc/AMvwaB3SgnJkiQ7R-3-Ct8E?rlkey=jayi0jlhdh0r15wcj5u8rgxge&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7mky7rlkrebg2wway07rc/AMvwaB3SgnJkiQ7R-3-Ct8E?rlkey=jayi0jlhdh0r15wcj5u8rgxge&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-113.jpg"
     },
     {
       "id": "119",
@@ -3183,7 +3183,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/0olierohd2raboj8h0wzx/AAUDWgY3Lcd5-T1u-YwWP0E?rlkey=84u8qvv682eujh246ii3c2aie&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/0olierohd2raboj8h0wzx/AAUDWgY3Lcd5-T1u-YwWP0E?rlkey=84u8qvv682eujh246ii3c2aie&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-119.jpg"
     },
     {
       "id": "132",
@@ -3197,7 +3197,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/2x2zwvti97dzghqq0ryl1/APll4QHjgyknA89rzynlxtM?rlkey=aaffer1zvedsjft7fsaki8a9z&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/2x2zwvti97dzghqq0ryl1/APll4QHjgyknA89rzynlxtM?rlkey=aaffer1zvedsjft7fsaki8a9z&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-132.jpg"
     },
     {
       "id": "153",
@@ -3211,7 +3211,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/bsi7nc3poun6v6yqlp71q/AGbIgF5AXo122cVuiI6lsHM?rlkey=17hxpa9kt2kga1tcuo5nxh16e&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/bsi7nc3poun6v6yqlp71q/AGbIgF5AXo122cVuiI6lsHM?rlkey=17hxpa9kt2kga1tcuo5nxh16e&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-153.jpg"
     },
     {
       "id": "155",
@@ -3225,7 +3225,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ziypdl345qmnk7wp8khyd/AJfteo4EKC1n1hWdLyWnwpI?rlkey=rnqmhkblzmmphrxrgjkcnskxf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ziypdl345qmnk7wp8khyd/AJfteo4EKC1n1hWdLyWnwpI?rlkey=rnqmhkblzmmphrxrgjkcnskxf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-155.jpg"
     },
     {
       "id": "158",
@@ -3239,7 +3239,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/76j9c684i1nmll6n8nkub/AM3-bK-BHFxoNQhe-L6a4aI?rlkey=pv09gdivf1cojokkv6f1h3tfu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/76j9c684i1nmll6n8nkub/AM3-bK-BHFxoNQhe-L6a4aI?rlkey=pv09gdivf1cojokkv6f1h3tfu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-158.jpg"
     },
     {
       "id": "161",
@@ -3253,7 +3253,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ghqt8kmwdvw8sz5rontj9/AI3q5bSWZ2eIjsuMZvcT4I4?rlkey=s6kdvbwx4zjgfqowc86509lu3&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ghqt8kmwdvw8sz5rontj9/AI3q5bSWZ2eIjsuMZvcT4I4?rlkey=s6kdvbwx4zjgfqowc86509lu3&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-161.jpg"
     },
     {
       "id": "162",
@@ -3267,7 +3267,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/w4dz00mwk3m8jqz0vltic/AM9pMATE1F0MdGA_swCOn88?rlkey=ct8au10jl1yr0l5q7sv9f6uvw&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/w4dz00mwk3m8jqz0vltic/AM9pMATE1F0MdGA_swCOn88?rlkey=ct8au10jl1yr0l5q7sv9f6uvw&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-162.jpg"
     },
     {
       "id": "163",
@@ -3281,7 +3281,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/j036bzi198xkp6a1r1tgd/AAoPIlcRjpQzMB_OEARIRCs?rlkey=db64ow3woyz6euarkss95plvy&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/j036bzi198xkp6a1r1tgd/AAoPIlcRjpQzMB_OEARIRCs?rlkey=db64ow3woyz6euarkss95plvy&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-163.jpg"
     },
     {
       "id": "164",
@@ -3295,7 +3295,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/f9glnhoi936pymcshw1as/AB_DzoXc5LTVj9CO5tDgISU?rlkey=5u0ilhkazeivc1z052ef25bct&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/f9glnhoi936pymcshw1as/AB_DzoXc5LTVj9CO5tDgISU?rlkey=5u0ilhkazeivc1z052ef25bct&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-164.jpg"
     },
     {
       "id": "171",
@@ -3309,7 +3309,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/99wlq8ab6u2x3ww0qe5vd/AAbzf0YgrpmZd1VOf-H0gXw?rlkey=37tt96wfttkic7x08ygutnrea&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/99wlq8ab6u2x3ww0qe5vd/AAbzf0YgrpmZd1VOf-H0gXw?rlkey=37tt96wfttkic7x08ygutnrea&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-171.jpg"
     },
     {
       "id": "172",
@@ -3323,7 +3323,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/f7af5b6m1hb7zln2suh29/ACv4fcu5FS0eLN_bNA-GJFQ?rlkey=k3w9vs6ohtid8bgrblrvdjrg4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/f7af5b6m1hb7zln2suh29/ACv4fcu5FS0eLN_bNA-GJFQ?rlkey=k3w9vs6ohtid8bgrblrvdjrg4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-172.jpg"
     },
     {
       "id": "173",
@@ -3337,7 +3337,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/pnhw3u4xzyfk48dfw57um/AIEuHUwtitjIowhe2J40WN8?rlkey=8rexuwvugk8vdiw4iej5009ix&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/pnhw3u4xzyfk48dfw57um/AIEuHUwtitjIowhe2J40WN8?rlkey=8rexuwvugk8vdiw4iej5009ix&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-173.jpg"
     },
     {
       "id": "176",
@@ -3351,7 +3351,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/vgx30flenmiyyfnk88yxh/AA9U7-HmGx--Ua62E_OQU0I?rlkey=hupef2f8rue2suc6qjsepjtyf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/vgx30flenmiyyfnk88yxh/AA9U7-HmGx--Ua62E_OQU0I?rlkey=hupef2f8rue2suc6qjsepjtyf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-176.jpg"
     },
     {
       "id": "178",
@@ -3365,7 +3365,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4ww4u6kcyimib60l0a2dy/APIOz1rFcgXkQF9FTNYe9Mw?rlkey=s8m03gaahc2u40eq3y6ucu1ch&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4ww4u6kcyimib60l0a2dy/APIOz1rFcgXkQF9FTNYe9Mw?rlkey=s8m03gaahc2u40eq3y6ucu1ch&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-178.jpg"
     },
     {
       "id": "180",
@@ -3379,7 +3379,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/dyyub1uy2bz57lc6zh7do/AAPRIOlFGw8-jYERiyu6QLc?rlkey=e01d6e8a6el7k7gvlt87foyos&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/dyyub1uy2bz57lc6zh7do/AAPRIOlFGw8-jYERiyu6QLc?rlkey=e01d6e8a6el7k7gvlt87foyos&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-180.jpg"
     },
     {
       "id": "181",
@@ -3393,7 +3393,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/x64h0ybxh2qcs4facwluy/AL6GoG3BjfTgKOOFIfg_zrE?rlkey=jw2gc35tr6a49tlxc49aln2yi&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/x64h0ybxh2qcs4facwluy/AL6GoG3BjfTgKOOFIfg_zrE?rlkey=jw2gc35tr6a49tlxc49aln2yi&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-181.jpg"
     },
     {
       "id": "183",
@@ -3407,7 +3407,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/sdw96axv5wk56kkhpwtyc/AKXKYc6mnNHin7ZqEls8SOQ?rlkey=e36sb4s80gi2p8xjlddphsqh9&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/sdw96axv5wk56kkhpwtyc/AKXKYc6mnNHin7ZqEls8SOQ?rlkey=e36sb4s80gi2p8xjlddphsqh9&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-183.jpg"
     },
     {
       "id": "186",
@@ -3421,7 +3421,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/56bdwi5o7cyfhhgl3cwiw/ANyKafyKOJlYgTCU9Jw3QuQ?rlkey=hatfp1rophoyrxmnbg56vap01&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/56bdwi5o7cyfhhgl3cwiw/ANyKafyKOJlYgTCU9Jw3QuQ?rlkey=hatfp1rophoyrxmnbg56vap01&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-186.jpg"
     },
     {
       "id": "187",
@@ -3435,7 +3435,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/iiflzcybr6kpk2xw9i0hg/AB8-Ta2bpaClcFsSPr_nxqI?rlkey=ilq4cl2s8o3ix7jwroyxx2lte&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/iiflzcybr6kpk2xw9i0hg/AB8-Ta2bpaClcFsSPr_nxqI?rlkey=ilq4cl2s8o3ix7jwroyxx2lte&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-187.jpg"
     },
     {
       "id": "191",
@@ -3449,7 +3449,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/m775yvqkjtnx6dg0a3w77/AM4Iv2f8MKeu_bIB9pOZv1w?rlkey=0icirw8ykgk4hthldn1serab1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/m775yvqkjtnx6dg0a3w77/AM4Iv2f8MKeu_bIB9pOZv1w?rlkey=0icirw8ykgk4hthldn1serab1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-191.jpg"
     },
     {
       "id": "211",
@@ -3463,7 +3463,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4pilcsn1xm5qdkitca8bo/AFWAssF2i7m9_HaPUHJV890?rlkey=4fakxg4ryf197m108rfn7x6i7&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4pilcsn1xm5qdkitca8bo/AFWAssF2i7m9_HaPUHJV890?rlkey=4fakxg4ryf197m108rfn7x6i7&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-211-d5fa8878f767.jpg"
     },
     {
       "id": "669",
@@ -3477,7 +3477,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/gme7z3e1bxvewpodtsy5t/AOs-uV7PuhUVGPVsDRBSh9o?rlkey=mipaisxnpuzckzyueyfg4006y&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/gme7z3e1bxvewpodtsy5t/AOs-uV7PuhUVGPVsDRBSh9o?rlkey=mipaisxnpuzckzyueyfg4006y&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-669-fccabfb763a8.jpg"
     },
     {
       "id": "700",
@@ -3491,7 +3491,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/tt79gzb4ypogf89onnolq/AEsnt_2nRXb0fityjldVQ6o?rlkey=a1uwwrht4f2o6452jz7f92xbf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/tt79gzb4ypogf89onnolq/AEsnt_2nRXb0fityjldVQ6o?rlkey=a1uwwrht4f2o6452jz7f92xbf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-700-e13cbc4c7560.jpg"
     },
     {
       "id": "3001",
@@ -3505,7 +3505,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/j8wgullok9cb28uc2sup6/AJS-smFyvhq2lNZz1c0zIPI?rlkey=myn7vm8ovf9kwcdvh90xi57rd&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/j8wgullok9cb28uc2sup6/AJS-smFyvhq2lNZz1c0zIPI?rlkey=myn7vm8ovf9kwcdvh90xi57rd&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-3001.jpg"
     },
     {
       "id": "3002",
@@ -3519,7 +3519,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/7k62kbeg0b7cw39q9gpf1/AJ9clisBqpBvoTreqmSTJJ8?rlkey=pyrm89qik05kdp6ccvx8tse5v&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/7k62kbeg0b7cw39q9gpf1/AJ9clisBqpBvoTreqmSTJJ8?rlkey=pyrm89qik05kdp6ccvx8tse5v&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-3002.jpg"
     },
     {
       "id": "3003",
@@ -3533,7 +3533,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4jxb2hm290rm14r2aj5sy/AL4nJe5Z4loW2xvc7WVEd7g?rlkey=e1z2zgu0ywxc1tjrmrw5dhh0s&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4jxb2hm290rm14r2aj5sy/AL4nJe5Z4loW2xvc7WVEd7g?rlkey=e1z2zgu0ywxc1tjrmrw5dhh0s&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-3003.jpg"
     },
     {
       "id": "3005",
@@ -3547,7 +3547,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/9txckfsv1alcfm7ggpxc9/AL4Ir85HVA4KuHRNhqH-ZOo?rlkey=5r9dehoqil7o2pi09smlj6dqm&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/9txckfsv1alcfm7ggpxc9/AL4Ir85HVA4KuHRNhqH-ZOo?rlkey=5r9dehoqil7o2pi09smlj6dqm&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-3005.jpg"
     },
     {
       "id": "RA13-1",
@@ -3561,7 +3561,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/y65yhlcsv8968gvlcxdpv/ACUIy52n337vfOQVkKVo1F4?rlkey=i5i0zes8whmrbi9o8tpdnaefx&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/y65yhlcsv8968gvlcxdpv/ACUIy52n337vfOQVkKVo1F4?rlkey=i5i0zes8whmrbi9o8tpdnaefx&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-1.jpg"
     },
     {
       "id": "RA13-49",
@@ -3575,7 +3575,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/hpbvi02kdapo20075ylr8/APIysBs02v2WRm5ecPH16LU?rlkey=ctfqk4m92liyh6cz5mbhkaj0n&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/hpbvi02kdapo20075ylr8/APIysBs02v2WRm5ecPH16LU?rlkey=ctfqk4m92liyh6cz5mbhkaj0n&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-ra13-49.jpg"
     },
     {
       "id": "U #10",
@@ -3589,7 +3589,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/br66vvgu3nck2yze8p1ba/AL36zYO9LQISsyfXvIiqLh8?rlkey=3ogjjwnjnhywzjab9ahxqdc2n&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/br66vvgu3nck2yze8p1ba/AL36zYO9LQISsyfXvIiqLh8?rlkey=3ogjjwnjnhywzjab9ahxqdc2n&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u-10.jpg"
     },
     {
       "id": "Z07",
@@ -3603,7 +3603,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/j6kohclcv9kbz4prol8g4/ADfPVPWy7rnoQu47gHB3ipk?rlkey=n2lv2ru5mybvjzas6hvahea3w&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/j6kohclcv9kbz4prol8g4/ADfPVPWy7rnoQu47gHB3ipk?rlkey=n2lv2ru5mybvjzas6hvahea3w&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-z07.jpg"
     },
     {
       "id": "009",
@@ -3617,7 +3617,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ll4468e2hxaxfagktmewb/ACctB3VF15pmImkHTgbApxM?rlkey=50pk93x7liq58n9ijqr3dotc1&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ll4468e2hxaxfagktmewb/ACctB3VF15pmImkHTgbApxM?rlkey=50pk93x7liq58n9ijqr3dotc1&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-009.jpg"
     },
     {
       "id": "072",
@@ -3631,7 +3631,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/jzwmptzx1u2qfuvhpivwz/AAfbpjUNl0Cr7Gzg9egYEWw?rlkey=7l30gnojie712h5mabl9t9gmi&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/jzwmptzx1u2qfuvhpivwz/AAfbpjUNl0Cr7Gzg9egYEWw?rlkey=7l30gnojie712h5mabl9t9gmi&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-072.jpg"
     },
     {
       "id": "074",
@@ -3645,7 +3645,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/mrytfivw19t18x39gwyiv/AJThV2aiYCnPIpsQwzX7YGk?rlkey=n475j0ydu43ausei7cmfbw165&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/mrytfivw19t18x39gwyiv/AJThV2aiYCnPIpsQwzX7YGk?rlkey=n475j0ydu43ausei7cmfbw165&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-074.jpg"
     },
     {
       "id": "079",
@@ -3659,7 +3659,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/e0e4rm65p9j8eh0qtl7yp/ACr-dlNs3s_R2me-10LaSWQ?rlkey=8ugsj7b4xpnnolq5oj28spfgw&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/e0e4rm65p9j8eh0qtl7yp/ACr-dlNs3s_R2me-10LaSWQ?rlkey=8ugsj7b4xpnnolq5oj28spfgw&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-079.jpg"
     },
     {
       "id": "085",
@@ -3673,7 +3673,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/omgyxo4vrfolu51uoo80b/ABsOcsYRsnbEK2KnNT6Wfbw?rlkey=oelaan095adl48nexjk7bo7qz&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/omgyxo4vrfolu51uoo80b/ABsOcsYRsnbEK2KnNT6Wfbw?rlkey=oelaan095adl48nexjk7bo7qz&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-085.jpg"
     },
     {
       "id": "087",
@@ -3687,7 +3687,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/4xprocawldgns3a4wghbn/AIAj4WIGzvK6UcZNn1cUGu8?rlkey=umtppls2imqswyj6mtqqi1btl&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/4xprocawldgns3a4wghbn/AIAj4WIGzvK6UcZNn1cUGu8?rlkey=umtppls2imqswyj6mtqqi1btl&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-087.jpg"
     },
     {
       "id": "088",
@@ -3701,7 +3701,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ckpaxz66ra6svxlvn31zy/AOVfhKg_EbJJhPkQ-Gf7oWM?rlkey=ccn3ue3k7ley9w3e6po3yz0sf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ckpaxz66ra6svxlvn31zy/AOVfhKg_EbJJhPkQ-Gf7oWM?rlkey=ccn3ue3k7ley9w3e6po3yz0sf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-088.jpg"
     },
     {
       "id": "091",
@@ -3715,7 +3715,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/drenapi8yagdjdzn8m01m/AD3tmD5PaBNC1w95dHIkPOI?rlkey=a8xrvqytjji25dk7xm7fvhglr&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/drenapi8yagdjdzn8m01m/AD3tmD5PaBNC1w95dHIkPOI?rlkey=a8xrvqytjji25dk7xm7fvhglr&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-091.jpg"
     },
     {
       "id": "093",
@@ -3729,7 +3729,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/kkpthnywqlwzaq1d3ohwq/ACMh_1mddgMviD8QS3avw94?rlkey=u9o39zwmkuo3o4rmvaf5yagd3&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/kkpthnywqlwzaq1d3ohwq/ACMh_1mddgMviD8QS3avw94?rlkey=u9o39zwmkuo3o4rmvaf5yagd3&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-093.jpg"
     },
     {
       "id": "094",
@@ -3743,7 +3743,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/q196mh92xz6rua3zuvwro/ADgP_sYc2acw5Si8Rw5itI4?rlkey=k9nlrpg4hhhk2h7hj22p5jixy&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/q196mh92xz6rua3zuvwro/ADgP_sYc2acw5Si8Rw5itI4?rlkey=k9nlrpg4hhhk2h7hj22p5jixy&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-094.jpg"
     },
     {
       "id": "095",
@@ -3757,7 +3757,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/e134cykiweqjew6i046xw/AGP2eaB9YrLxrOd-rca2qOI?rlkey=rpd021iwg6arnfig25vzqlfw9&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/e134cykiweqjew6i046xw/AGP2eaB9YrLxrOd-rca2qOI?rlkey=rpd021iwg6arnfig25vzqlfw9&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-095.jpg"
     },
     {
       "id": "096",
@@ -3771,7 +3771,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/z9aflmr61f7mvgff9giit/AAIJngeOEZ_CD-K0vrFA0jM?rlkey=bkcoqemh2g1hz5cng0lik1j84&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/z9aflmr61f7mvgff9giit/AAIJngeOEZ_CD-K0vrFA0jM?rlkey=bkcoqemh2g1hz5cng0lik1j84&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-096.jpg"
     },
     {
       "id": "097",
@@ -3785,7 +3785,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/azqq2stybwn88yzq3qj8m/AOQ3WBLcEjQvXej9hy0dF-M?rlkey=s4ir78m58fmlrjkahhfvcyuev&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/azqq2stybwn88yzq3qj8m/AOQ3WBLcEjQvXej9hy0dF-M?rlkey=s4ir78m58fmlrjkahhfvcyuev&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-097.jpg"
     },
     {
       "id": "098",
@@ -3799,7 +3799,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/h0wr4ehoa7i2i9icn3dj6/AH6-AGwpEyRYuC0SNlN24DE?rlkey=jgnv1ali7bjg556z4yfvplpxu&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/h0wr4ehoa7i2i9icn3dj6/AH6-AGwpEyRYuC0SNlN24DE?rlkey=jgnv1ali7bjg556z4yfvplpxu&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-098.jpg"
     },
     {
       "id": "099",
@@ -3813,7 +3813,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/0cbrpwsg6u2074lsal1o4/APrAbI47uKGnimKAHft5rXg?rlkey=ba4l93gkj43vbgs23um8n9jsf&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/0cbrpwsg6u2074lsal1o4/APrAbI47uKGnimKAHft5rXg?rlkey=ba4l93gkj43vbgs23um8n9jsf&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-099.jpg"
     },
     {
       "id": "100",
@@ -3827,7 +3827,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/uwxe39lqzmzyrzofbxjnd/ANF4MAEksW-zNgZfng8Zo6Q?rlkey=bnvh3rjqxom55y1ilf8vwyju4&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/uwxe39lqzmzyrzofbxjnd/ANF4MAEksW-zNgZfng8Zo6Q?rlkey=bnvh3rjqxom55y1ilf8vwyju4&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-100.jpg"
     },
     {
       "id": "101",
@@ -3841,7 +3841,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/xtxjvekqu87rydzpejymz/AB9kWziNEFpVy0wP1qV6n20?rlkey=9gjggxro2o0mbngdu8d813bhi&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/xtxjvekqu87rydzpejymz/AB9kWziNEFpVy0wP1qV6n20?rlkey=9gjggxro2o0mbngdu8d813bhi&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-101.jpg"
     },
     {
       "id": "104",
@@ -3855,7 +3855,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/hmdmai8l1rwh6onieqn30/AAyVjuxkDzT_swgA6BYIj1Y?rlkey=08zoa17icr1hebp5d2ddyqa8p&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/hmdmai8l1rwh6onieqn30/AAyVjuxkDzT_swgA6BYIj1Y?rlkey=08zoa17icr1hebp5d2ddyqa8p&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-104.jpg"
     },
     {
       "id": "105",
@@ -3869,7 +3869,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/61lgolto4wjxlsjij02hu/AAdKBNbf9QXzAtzcX5h7R8k?rlkey=5rsmnwjbjcq0ybdeyjiksrt64&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/61lgolto4wjxlsjij02hu/AAdKBNbf9QXzAtzcX5h7R8k?rlkey=5rsmnwjbjcq0ybdeyjiksrt64&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-105.jpg"
     },
     {
       "id": "109",
@@ -3883,7 +3883,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/ppub5jwnwnnyapsf7kd3g/ANeKeg3VGBf12ORTuEpVbSc?rlkey=uo8usi3zp8c771u3npb9dn9ex&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/ppub5jwnwnnyapsf7kd3g/ANeKeg3VGBf12ORTuEpVbSc?rlkey=uo8usi3zp8c771u3npb9dn9ex&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-109.jpg"
     },
     {
       "id": "110",
@@ -3897,7 +3897,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/6fug99o6gmm2z9nr35pzi/AACYgX7M0xGyQ9-TIaVFWl8?rlkey=ezd789prmtke97wrmrpopd70x&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/6fug99o6gmm2z9nr35pzi/AACYgX7M0xGyQ9-TIaVFWl8?rlkey=ezd789prmtke97wrmrpopd70x&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-110.jpg"
     },
     {
       "id": "112",
@@ -3911,7 +3911,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/qzrmvbmwyln0x6h651y0i/APmpQ3rGgjswLxBEDHSGkcw?rlkey=9xivrhp1cc3c4qpblqa00gwc5&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/qzrmvbmwyln0x6h651y0i/APmpQ3rGgjswLxBEDHSGkcw?rlkey=9xivrhp1cc3c4qpblqa00gwc5&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-112.jpg"
     },
     {
       "id": "114",
@@ -3925,7 +3925,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/3ke39fgrbozjf5bvxnlph/AK6xG6Kg0Wcpvq0NLLNRbVo?rlkey=5xc9snpi835aow4wupwp5i5w6&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/3ke39fgrbozjf5bvxnlph/AK6xG6Kg0Wcpvq0NLLNRbVo?rlkey=5xc9snpi835aow4wupwp5i5w6&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-114.jpg"
     },
     {
       "id": "116",
@@ -3939,7 +3939,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/kdv1kc10ign9ilmrr7ik8/AGUrGuTo-jdne1tSy1gzy_Q?rlkey=0i46et69l7y98yzil2cfvgj5m&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/kdv1kc10ign9ilmrr7ik8/AGUrGuTo-jdne1tSy1gzy_Q?rlkey=0i46et69l7y98yzil2cfvgj5m&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-116.jpg"
     },
     {
       "id": "117",
@@ -3953,7 +3953,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/5gge3h3kflyjdamzwc1qs/APFzf9Kf3EoN5RXoGDD6V24?rlkey=coeynn21gcyetndkvix3zm6wc&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/5gge3h3kflyjdamzwc1qs/APFzf9Kf3EoN5RXoGDD6V24?rlkey=coeynn21gcyetndkvix3zm6wc&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-117.jpg"
     },
     {
       "id": "118",
@@ -3967,7 +3967,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/84zc8qc9wnefzshyokqbq/AIvtmrl9W-gwcp1S529t3Ik?rlkey=119scirzwph2vpff4434j4cxq&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/84zc8qc9wnefzshyokqbq/AIvtmrl9W-gwcp1S529t3Ik?rlkey=119scirzwph2vpff4434j4cxq&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-118.jpg"
     },
     {
       "id": "U #1",
@@ -3981,7 +3981,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/74a0gqhtp22r1lhiskgcy/ALNK6ypStcjr_tSNHQfbaJ8?rlkey=xo397dcs68zjp5vk481wly386&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/74a0gqhtp22r1lhiskgcy/ALNK6ypStcjr_tSNHQfbaJ8?rlkey=xo397dcs68zjp5vk481wly386&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u-1.jpg"
     },
     {
       "id": "U #2",
@@ -3995,7 +3995,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/2kdw5fc0sj5vf6ksejlm3/APeLPPDCFxwSmLkaLa_ZltE?rlkey=rknb6880exvjxbp0rb3xh2t7y&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/2kdw5fc0sj5vf6ksejlm3/APeLPPDCFxwSmLkaLa_ZltE?rlkey=rknb6880exvjxbp0rb3xh2t7y&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u-2.jpg"
     },
     {
       "id": "U #3",
@@ -4009,7 +4009,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/jtbz126rnq8i3s99mcb1b/AAWcVj1WuFEWw9eTJCd-AuY?rlkey=qggsyyjnytax2zcrrke1bk14r&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/jtbz126rnq8i3s99mcb1b/AAWcVj1WuFEWw9eTJCd-AuY?rlkey=qggsyyjnytax2zcrrke1bk14r&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u-3.jpg"
     },
     {
       "id": "U #4",
@@ -4023,7 +4023,7 @@ window.RUG_DATA = {
       "sold": false,
       "imageUrl": "https://www.dropbox.com/scl/fo/mxm3fc86eintzrzpuifu7/AAfn7-GPQ6H9hgI4z65Itj4?rlkey=jssok52m81m5pg24y3a54ma4b&dl=0",
       "downloadUrl": "https://www.dropbox.com/scl/fo/mxm3fc86eintzrzpuifu7/AAfn7-GPQ6H9hgI4z65Itj4?rlkey=jssok52m81m5pg24y3a54ma4b&dl=1",
-      "thumbnail": ""
+      "thumbnail": "assets/rug-u-4.jpg"
     }
   ]
 };

@@ -109,8 +109,29 @@ function assetName(id) {
   return `rug-${safeId || "item"}.jpg`;
 }
 
-function localThumbnail(title) {
-  const name = assetName(title);
+function shortRecordId(blockId) {
+  return String(blockId || "")
+    .replace(/[^a-z0-9]/gi, "")
+    .slice(-12)
+    .toLowerCase();
+}
+
+function duplicateIds(rugs) {
+  const counts = new Map();
+  for (const rug of rugs) counts.set(rug.id, (counts.get(rug.id) || 0) + 1);
+  return new Set([...counts].filter(([, count]) => count > 1).map(([id]) => id));
+}
+
+function assetNameForRecord(rug, duplicates) {
+  if (!duplicates.has(rug.id)) return assetName(rug.id);
+
+  const base = assetName(rug.id).replace(/\.jpg$/, "");
+  const suffix = shortRecordId(rug.notionBlockId);
+  return `${base}-${suffix || "duplicate"}.jpg`;
+}
+
+function localThumbnail(rug, duplicates) {
+  const name = assetNameForRecord(rug, duplicates);
   const path = new URL(`../assets/${name}`, import.meta.url);
   return existsSync(path) ? `assets/${name}` : "";
 }
@@ -134,7 +155,7 @@ function readRecord(block) {
     sold: ["yes", "true", "1", "checked"].includes(soldText),
     imageUrl,
     downloadUrl: downloadUrl(imageUrl),
-    thumbnail: localThumbnail(title),
+    thumbnail: "",
   };
 }
 
@@ -184,6 +205,11 @@ const rugs = Object.values(blocks)
   .map(readRecord)
   .filter((rug) => rug.id)
   .sort(sortRugs);
+const duplicates = duplicateIds(rugs);
+const rugsWithThumbnails = rugs.map((rug) => ({
+  ...rug,
+  thumbnail: localThumbnail(rug, duplicates),
+}));
 
 const data = {
   source: {
@@ -193,8 +219,8 @@ const data = {
     fetchedAt: new Date().toISOString(),
     originalUrl: "https://rayvisuals.notion.site/rugdatabase?v=2c04b7cd2f0a800e8240000c6de2b0da",
   },
-  summary: summarize(rugs),
-  rugs,
+  summary: summarize(rugsWithThumbnails),
+  rugs: rugsWithThumbnails,
 };
 
 await mkdir(new URL("../data/", import.meta.url), { recursive: true });
