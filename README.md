@@ -2,6 +2,8 @@
 
 Static prototype for turning the public Notion rug database into a browsable catalog.
 
+Live site: https://hcrane-png.github.io/rug-warehouse-prototype/
+
 Open `index.html` in a browser, or run a simple local server from this folder:
 
 ```bash
