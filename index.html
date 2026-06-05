@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Rug Warehouse Prototype</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">The Rug Warehouse</p>
+          <h1>Catalog</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" id="toggle-density" type="button" title="Toggle compact grid" aria-label="Toggle compact grid">
+            <span aria-hidden="true">Grid</span>
+          </button>
+          <a class="button primary" id="source-link" href="#" target="_blank" rel="noreferrer">Notion Source</a>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="filters" aria-label="Catalog filters">
+          <label class="field-label" for="search">Search</label>
+          <input id="search" type="search" placeholder="Rug ID, size, country, style">
+
+          <div class="filter-group">
+            <p class="field-label">Size</p>
+            <div class="chip-row" id="size-filters"></div>
+          </div>
+
+          <div class="filter-group">
+            <label class="field-label" for="sort">Sort</label>
+            <select id="sort">
+              <option value="size-title">Size, then ID</option>
+              <option value="price-asc">Price low to high</option>
+              <option value="price-desc">Price high to low</option>
+              <option value="title">Rug ID</option>
+            </select>
+          </div>
+
+          <label class="checkbox-row">
+            <input id="priced-only" type="checkbox">
+            <span>Priced only</span>
+          </label>
+
+          <section class="stats" aria-label="Catalog stats">
+            <div>
+              <span id="stat-total">0</span>
+              <small>active rugs</small>
+            </div>
+            <div>
+              <span id="stat-priced">0</span>
+              <small>with prices</small>
+            </div>
+            <div>
+              <span id="stat-visible">0</span>
+              <small>visible</small>
+            </div>
+          </section>
+        </aside>
+
+        <section class="catalog" aria-label="Rug catalog">
+          <div class="catalog-toolbar">
+            <div>
+              <p class="eyebrow">Inventory</p>
+              <h2 id="result-heading">Active rugs</h2>
+            </div>
+            <div class="active-filters" id="active-filters"></div>
+          </div>
+          <div class="grid" id="rug-grid"></div>
+        </section>
+
+        <aside class="details" id="details" aria-label="Selected rug">
+          <div class="details-empty">
+            <p class="eyebrow">Selection</p>
+            <h2>Choose a rug</h2>
+            <p>Details and image-folder actions will appear here.</p>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="data/rugs.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
